@@ -55,10 +55,8 @@ after each resume.
 - **Adzuna's total count** is not deduplicated, so it is shown separately.
 - **The skill grounding check** drops skills the model paraphrased (recall traded for
   traceability).
-- **Not verified against live services.** The build environment could not reach Adzuna or
-  Gemini; live behaviour was tested with mocked HTTP and a scripted tool-calling model, and the
-  samples are labelled MOCK DEMONSTRATION DATA. `python main.py check` verifies both services
-  with real calls; the first live runs may need prompt or threshold tuning.
+- **Verified live on 14 December 2026.** `python main.py check` verified Adzuna, Gemini structured output and Gemini tool calling with real calls. The two runs in `samples/live/` use real Adzuna postings: Data Analyst in Bangalore with 217 analysed postings, and Engineer in Texas with 236, including the clarification pause and answers. Gemini quota was exhausted during parts of sample generation, so the affected steps used the documented rule based and template fallbacks, which the reports disclose. The older `samples/sample_*` folders remain labelled MOCK DEMONSTRATION DATA. Live prompt and threshold tuning may still improve relevance on new role and location pairs.
+
 
 ## Future improvements
 
