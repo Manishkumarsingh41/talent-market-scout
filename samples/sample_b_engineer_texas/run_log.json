@@ -1,0 +1,149 @@
+{
+  "plan": {
+    "country_code": "us",
+    "location": "Texas",
+    "location_label": "Texas, United States",
+    "title_variants": [
+      "Software Engineer",
+      "Software Developer",
+      "Backend Engineer"
+    ],
+    "fallback_titles": [
+      "Full Stack Developer",
+      "Application Developer"
+    ],
+    "title_only": true,
+    "max_days_old": 30,
+    "target_postings": 250,
+    "distance_km": null,
+    "currency": "USD",
+    "rationale": "Search 3 common title variants in Texas, United States for postings from the last 30 days, matching keywords in the job title.",
+    "broadening_steps": []
+  },
+  "query_log": [
+    {
+      "attempt": 0,
+      "title": "Software Engineer",
+      "location": "Texas",
+      "country_code": "us",
+      "page": 1,
+      "title_only": true,
+      "max_days_old": 30,
+      "status": "ok",
+      "results": 50,
+      "total_available": 364,
+      "source": "mock",
+      "error": null,
+      "at": "2026-12-12T10:48:38.100617Z"
+    },
+    {
+      "attempt": 0,
+      "title": "Software Developer",
+      "location": "Texas",
+      "country_code": "us",
+      "page": 1,
+      "title_only": true,
+      "max_days_old": 30,
+      "status": "ok",
+      "results": 50,
+      "total_available": 62,
+      "source": "mock",
+      "error": null,
+      "at": "2026-12-12T10:48:38.113951Z"
+    },
+    {
+      "attempt": 0,
+      "title": "Backend Engineer",
+      "location": "Texas",
+      "country_code": "us",
+      "page": 1,
+      "title_only": true,
+      "max_days_old": 30,
+      "status": "ok",
+      "results": 50,
+      "total_available": 62,
+      "source": "mock",
+      "error": null,
+      "at": "2026-12-12T10:48:38.116673Z"
+    },
+    {
+      "attempt": 0,
+      "title": "Software Engineer",
+      "location": "Texas",
+      "country_code": "us",
+      "page": 2,
+      "title_only": true,
+      "max_days_old": 30,
+      "status": "ok",
+      "results": 50,
+      "total_available": 364,
+      "source": "mock",
+      "error": null,
+      "at": "2026-12-12T10:48:38.123241Z"
+    },
+    {
+      "attempt": 0,
+      "title": "Software Engineer",
+      "location": "Texas",
+      "country_code": "us",
+      "page": 3,
+      "title_only": true,
+      "max_days_old": 30,
+      "status": "ok",
+      "results": 50,
+      "total_available": 364,
+      "source": "mock",
+      "error": null,
+      "at": "2026-12-12T10:48:38.125850Z"
+    }
+  ],
+  "dedupe_summary": {
+    "fetched": 250,
+    "duplicates_removed": 13,
+    "irrelevant": 0,
+    "relevant": 237,
+    "analysed": 237,
+    "enough": true
+  },
+  "batch_reports": [
+    {
+      "batch_id": 0,
+      "postings": 50,
+      "method": "lexicon",
+      "dropped_unsupported_skills": 0,
+      "note": null
+    },
+    {
+      "batch_id": 1,
+      "postings": 50,
+      "method": "lexicon",
+      "dropped_unsupported_skills": 0,
+      "note": null
+    },
+    {
+      "batch_id": 2,
+      "postings": 50,
+      "method": "lexicon",
+      "dropped_unsupported_skills": 0,
+      "note": null
+    },
+    {
+      "batch_id": 3,
+      "postings": 50,
+      "method": "lexicon",
+      "dropped_unsupported_skills": 0,
+      "note": null
+    },
+    {
+      "batch_id": 4,
+      "postings": 37,
+      "method": "lexicon",
+      "dropped_unsupported_skills": 0,
+      "note": null
+    }
+  ],
+  "assumptions": [
+    "No seniority was given, so postings at all levels are included."
+  ],
+  "warnings": []
+}

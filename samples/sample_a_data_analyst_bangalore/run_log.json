@@ -1,0 +1,187 @@
+{
+  "plan": {
+    "country_code": "in",
+    "location": "Bangalore",
+    "location_label": "Bangalore, India",
+    "title_variants": [
+      "Data Analyst",
+      "Business Intelligence Analyst",
+      "Reporting Analyst"
+    ],
+    "fallback_titles": [
+      "Analytics Analyst",
+      "MIS Analyst",
+      "Insights Analyst"
+    ],
+    "title_only": true,
+    "max_days_old": 30,
+    "target_postings": 250,
+    "distance_km": null,
+    "currency": "INR",
+    "rationale": "Search 3 common title variants in Bangalore, India for postings from the last 30 days, matching keywords in the job title.",
+    "broadening_steps": []
+  },
+  "query_log": [
+    {
+      "attempt": 0,
+      "title": "Data Analyst",
+      "location": "Bangalore",
+      "country_code": "in",
+      "page": 1,
+      "title_only": true,
+      "max_days_old": 30,
+      "status": "ok",
+      "results": 50,
+      "total_available": 234,
+      "source": "mock",
+      "error": null,
+      "at": "2026-12-12T10:48:37.792321Z"
+    },
+    {
+      "attempt": 0,
+      "title": "Business Intelligence Analyst",
+      "location": "Bangalore",
+      "country_code": "in",
+      "page": 1,
+      "title_only": true,
+      "max_days_old": 30,
+      "status": "ok",
+      "results": 27,
+      "total_available": 27,
+      "source": "mock",
+      "error": null,
+      "at": "2026-12-12T10:48:37.800383Z"
+    },
+    {
+      "attempt": 0,
+      "title": "Reporting Analyst",
+      "location": "Bangalore",
+      "country_code": "in",
+      "page": 1,
+      "title_only": true,
+      "max_days_old": 30,
+      "status": "ok",
+      "results": 21,
+      "total_available": 21,
+      "source": "mock",
+      "error": null,
+      "at": "2026-12-12T10:48:37.802738Z"
+    },
+    {
+      "attempt": 0,
+      "title": "Data Analyst",
+      "location": "Bangalore",
+      "country_code": "in",
+      "page": 2,
+      "title_only": true,
+      "max_days_old": 30,
+      "status": "ok",
+      "results": 50,
+      "total_available": 234,
+      "source": "mock",
+      "error": null,
+      "at": "2026-12-12T10:48:37.805917Z"
+    },
+    {
+      "attempt": 0,
+      "title": "Data Analyst",
+      "location": "Bangalore",
+      "country_code": "in",
+      "page": 3,
+      "title_only": true,
+      "max_days_old": 30,
+      "status": "ok",
+      "results": 50,
+      "total_available": 234,
+      "source": "mock",
+      "error": null,
+      "at": "2026-12-12T10:48:37.814807Z"
+    },
+    {
+      "attempt": 0,
+      "title": "Data Analyst",
+      "location": "Bangalore",
+      "country_code": "in",
+      "page": 4,
+      "title_only": true,
+      "max_days_old": 30,
+      "status": "ok",
+      "results": 50,
+      "total_available": 234,
+      "source": "mock",
+      "error": null,
+      "at": "2026-12-12T10:48:37.819114Z"
+    },
+    {
+      "attempt": 0,
+      "title": "Data Analyst",
+      "location": "Bangalore",
+      "country_code": "in",
+      "page": 5,
+      "title_only": true,
+      "max_days_old": 30,
+      "status": "ok",
+      "results": 34,
+      "total_available": 234,
+      "source": "mock",
+      "error": null,
+      "at": "2026-12-12T10:48:37.821011Z"
+    }
+  ],
+  "dedupe_summary": {
+    "fetched": 282,
+    "duplicates_removed": 17,
+    "irrelevant": 0,
+    "relevant": 265,
+    "analysed": 265,
+    "enough": true
+  },
+  "batch_reports": [
+    {
+      "batch_id": 0,
+      "postings": 50,
+      "method": "lexicon",
+      "dropped_unsupported_skills": 0,
+      "note": null
+    },
+    {
+      "batch_id": 1,
+      "postings": 50,
+      "method": "lexicon",
+      "dropped_unsupported_skills": 0,
+      "note": null
+    },
+    {
+      "batch_id": 2,
+      "postings": 50,
+      "method": "lexicon",
+      "dropped_unsupported_skills": 0,
+      "note": null
+    },
+    {
+      "batch_id": 3,
+      "postings": 50,
+      "method": "lexicon",
+      "dropped_unsupported_skills": 0,
+      "note": null
+    },
+    {
+      "batch_id": 4,
+      "postings": 50,
+      "method": "lexicon",
+      "dropped_unsupported_skills": 0,
+      "note": null
+    },
+    {
+      "batch_id": 5,
+      "postings": 15,
+      "method": "lexicon",
+      "dropped_unsupported_skills": 0,
+      "note": null
+    }
+  ],
+  "assumptions": [
+    "No seniority was given, so postings at all levels are included."
+  ],
+  "warnings": []
+}

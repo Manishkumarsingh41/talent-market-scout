@@ -1,0 +1,16 @@
+{
+  "request_text": "Engineer, Texas",
+  "scripted_answers": [
+    {
+      "answers": {
+        "role": "Software Engineer",
+        "location": "All of Texas"
+      }
+    }
+  ],
+  "data_source": "mock",
+  "data_mode": "MOCK DEMONSTRATION DATA (synthetic postings; not market evidence)",
+  "llm_mode": "offline (rule-based reasoner, no LLM calls)",
+  "thread_id": "b9f80abe66e442fdad1beedafdd156b6",
+  "generated_at": "2026-12-12T10:48:38+00:00"
+}

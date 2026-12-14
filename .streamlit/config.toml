@@ -1,0 +1,8 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true
+# Bind to localhost for local runs (also skips Streamlit's external-IP lookup).
+# docker-compose overrides this with --server.address 0.0.0.0.
+address = "localhost"

@@ -1,0 +1,55 @@
+{
+  "_fixture_note": "Synthetic payload shaped like the documented Adzuna /search response. Not real postings.",
+  "count": 1240,
+  "mean": 812345.5,
+  "results": [
+    {
+      "id": "4401",
+      "title": "<strong>Data</strong> <strong>Analyst</strong>",
+      "description": "Fixture Co is hiring a Data Analyst. Must know SQL, Postgres and Power BI. &amp; Excel.",
+      "created": "2026-12-08T10:00:00Z",
+      "redirect_url": "https://www.adzuna.in/details/4401",
+      "company": {"display_name": "Fixture Co"},
+      "location": {"display_name": "Bangalore, Karnataka", "area": ["India", "Karnataka", "Bangalore"]},
+      "category": {"label": "IT Jobs", "tag": "it-jobs"},
+      "salary_min": 800000,
+      "salary_max": 1200000,
+      "salary_is_predicted": "0",
+      "contract_time": "full_time",
+      "contract_type": "permanent"
+    },
+    {
+      "id": "4402",
+      "title": "Senior Data Analyst",
+      "description": "Python, Tableau and stakeholder management.",
+      "created": "2026-12-01T09:30:00Z",
+      "redirect_url": "https://www.adzuna.in/details/4402",
+      "company": {"display_name": "Example Analytics"},
+      "location": {"display_name": "Bangalore", "area": ["India", "Bangalore"]},
+      "salary_min": 1500000,
+      "salary_max": 1500000,
+      "salary_is_predicted": "1"
+    },
+    {
+      "id": "4403",
+      "title": "Data Analyst - Reporting",
+      "description": "No salary given. SQL required.",
+      "created": "not-a-date",
+      "redirect_url": "https://www.adzuna.in/details/4403",
+      "company": {"display_name": "Fixture Co"},
+      "location": {"display_name": "Bangalore"},
+      "salary_min": "n/a"
+    },
+    {
+      "id": "4404",
+      "description": "Missing title, so this result is malformed.",
+      "redirect_url": "https://www.adzuna.in/details/4404"
+    },
+    {
+      "id": "4405",
+      "title": "Data Analyst",
+      "description": "Missing redirect_url, so this result is malformed."
+    },
+    "not-an-object"
+  ]
+}

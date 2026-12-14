@@ -1,0 +1,2853 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore, India",
+  "headline": "Data Analyst, Bangalore — talent market brief",
+  "summary": "Using demo (mock) data, 265 relevant Data Analyst postings were found in Bangalore, India over the last 30 days, from 16 employers. Median advertised pay is ₹11.6L per year (₹9.6L to ₹14.0L for the middle 50%), and 51% of postings publish pay. Employers most often ask for SQL, Excel and Python.",
+  "insights": [
+    {
+      "dimension": "demand",
+      "finding": "265 relevant postings from the last 30 days remained after removing 17 duplicates; the demo jobs source reported 234 matching ads for 'Data Analyst'.",
+      "confidence": "High",
+      "supporting_postings": 265,
+      "explanation": "Shows how much live demand there is for this profile in Bangalore, India.",
+      "fact_id": "F1",
+      "basis": "Count of fetched postings left after removing duplicate ids and re-posts and dropping titles that do not match a searched title variant; the API total is the 'count' field of the main title's search (not deduplicated).",
+      "example_posting_ids": [
+        "mock:4502440733",
+        "mock:4500186871",
+        "mock:4501981921"
+      ]
+    },
+    {
+      "dimension": "compensation",
+      "finding": "Median advertised pay is ₹11.6L per year, with the middle 50% between ₹9.6L and ₹14.0L (134 postings with published pay).",
+      "confidence": "High",
+      "supporting_postings": 134,
+      "explanation": "A band inside this range is in line with what competing employers advertise.",
+      "fact_id": "F2",
+      "basis": "Median and 25th/75th percentiles of annualised pay midpoints (INR) over postings with employer-published pay; estimated salaries and 3x-IQR outliers excluded (see compensation notes).",
+      "example_posting_ids": [
+        "mock:4502440733",
+        "mock:4002635776",
+        "mock:4001814559"
+      ]
+    },
+    {
+      "dimension": "compensation",
+      "finding": "51% of postings publish pay (134 of 265); 25 more show only an estimated salary.",
+      "confidence": "High",
+      "supporting_postings": 265,
+      "explanation": "Most competitors publish pay, so an ad without a band will look weaker.",
+      "fact_id": "F3",
+      "basis": "Postings with an employer-published salary divided by relevant postings.",
+      "example_posting_ids": [
+        "mock:4502440733",
+        "mock:4002635776",
+        "mock:4001814559"
+      ]
+    },
+    {
+      "dimension": "skills",
+      "finding": "The most requested skills are SQL (190 postings), Excel (151 postings), Python (123 postings), Power BI (102 postings), Tableau (88 postings).",
+      "confidence": "High",
+      "supporting_postings": 190,
+      "explanation": "These should lead the job description and the screening criteria.",
+      "fact_id": "F4",
+      "basis": "Number of postings that mention each skill, counted once per posting, with spelling variants merged.",
+      "example_posting_ids": [
+        "mock:4502440733",
+        "mock:4500186871",
+        "mock:4501981921"
+      ]
+    },
+    {
+      "dimension": "skills",
+      "finding": "SQL appears in 72% of postings (190 of 265).",
+      "confidence": "High",
+      "supporting_postings": 190,
+      "explanation": "SQL is effectively a baseline requirement for this role.",
+      "fact_id": "F5",
+      "basis": "Postings mentioning SQL divided by relevant postings.",
+      "example_posting_ids": [
+        "mock:4502440733",
+        "mock:4500186871",
+        "mock:4501981921"
+      ]
+    },
+    {
+      "dimension": "demand",
+      "finding": "16 employers are hiring; the most active are Kaveri Analytics (79), Nilgiri Systems (47), Saffron Retail Labs (22).",
+      "confidence": "High",
+      "supporting_postings": 265,
+      "explanation": "These are the employers the client competes with for the same candidates.",
+      "fact_id": "F6",
+      "basis": "Distinct non-empty employer names among relevant postings, with postings per employer.",
+      "example_posting_ids": [
+        "mock:4502440733",
+        "mock:4001814559",
+        "mock:4000144420"
+      ]
+    },
+    {
+      "dimension": "demand",
+      "finding": "39% of dated postings were published in the last 7 days (median age 9.6 days).",
+      "confidence": "High",
+      "supporting_postings": 265,
+      "explanation": "Fresh ads mean employers are hiring now rather than leaving old ads up.",
+      "fact_id": "F7",
+      "basis": "Share of postings with a creation date at most 7 days before the run; median of posting ages in days.",
+      "example_posting_ids": [
+        "mock:4502440733",
+        "mock:4500186871",
+        "mock:4501981921"
+      ]
+    },
+    {
+      "dimension": "demand",
+      "finding": "The most common advertised title is 'Data Analyst' (101 postings, 38%).",
+      "confidence": "High",
+      "supporting_postings": 101,
+      "explanation": "Using the title candidates already search for improves ad visibility.",
+      "fact_id": "F8",
+      "basis": "Most frequent exact job title among relevant postings.",
+      "example_posting_ids": [
+        "mock:4501981921",
+        "mock:4002635776",
+        "mock:4000824382"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Data Analyst",
+    "title_basis": "Advertised as 'Data Analyst' in 101 of 265 relevant postings.",
+    "salary_band": {
+      "currency": "INR",
+      "period": "annual",
+      "low": 958536.0,
+      "high": 1395555.0,
+      "basis": "Middle 50% of 134 postings with published pay, annualised."
+    },
+    "salary_note": null,
+    "top_skills": [
+      "SQL",
+      "Excel",
+      "Python",
+      "Power BI",
+      "Tableau"
+    ],
+    "top_skills_detail": [
+      {
+        "skill": "SQL",
+        "postings": 190,
+        "share": 0.717
+      },
+      {
+        "skill": "Excel",
+        "postings": 151,
+        "share": 0.5698
+      },
+      {
+        "skill": "Python",
+        "postings": 123,
+        "share": 0.4642
+      },
+      {
+        "skill": "Power BI",
+        "postings": 102,
+        "share": 0.3849
+      },
+      {
+        "skill": "Tableau",
+        "postings": 88,
+        "share": 0.3321
+      }
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "265 matching ads across 16 employers means candidates have options, so pay and ad quality will decide who hires.",
+    "confidence": "High"
+  },
+  "run_notes": {
+    "data_source": "mock",
+    "is_demo_data": true,
+    "evidence_status": "mock_demonstration_data",
+    "api_calls": 7,
+    "api_errors": 0,
+    "llm_mode": "offline (rule-based reasoner, no LLM calls)",
+    "questions_asked": [],
+    "postings_fetched": 282,
+    "duplicates_removed": 17,
+    "irrelevant_filtered": 0,
+    "postings_analysed": 265,
+    "search_attempts": 1,
+    "broadening_steps": [],
+    "queries": [
+      "Attempt 1: 'Data Analyst' in Bangalore (pages 1-5, last 30 days) - 234 matching ads",
+      "Attempt 1: 'Business Intelligence Analyst' in Bangalore (page 1, last 30 days) - 27 matching ads",
+      "Attempt 1: 'Reporting Analyst' in Bangalore (page 1, last 30 days) - 21 matching ads"
+    ],
+    "assumptions": [
+      "No seniority was given, so postings at all levels are included.",
+      "Annualised as hourly x 2,080, daily x 260, weekly x 52, monthly x 12.",
+      "67 salaries had no stated pay period; it was inferred from the amount (e.g. small values read as hourly).",
+      "25 postings only carried an estimated (predicted) salary rather than employer-published pay; excluded.",
+      "Hiring outlook classified by the 'many_employers' rule (thresholds in app/analysis/outlook.py); job ads only show demand, not candidate supply."
+    ],
+    "warnings": [],
+    "limited_sample": false,
+    "generated_at": "2026-12-12T10:48:38.058987Z"
+  },
+  "sources": [
+    {
+      "posting_id": "mock:4502440733",
+      "title": "Junior Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4502440733",
+      "created_at": "2026-12-12T10:48:37Z",
+      "annual_salary_mid": 924000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4500186871",
+      "title": "Senior Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4500186871",
+      "created_at": "2026-12-12T10:48:37Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4501981921",
+      "title": "Data Analyst",
+      "company": "Konark Software",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4501981921",
+      "created_at": "2026-12-12T10:48:37Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002635776",
+      "title": "Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002635776",
+      "created_at": "2026-12-12T10:46:00Z",
+      "annual_salary_mid": 1145000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001701347",
+      "title": "Senior Data Analyst",
+      "company": "Vindhya Consulting",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001701347",
+      "created_at": "2026-12-12T05:36:59Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001814559",
+      "title": "Reporting Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001814559",
+      "created_at": "2026-12-12T05:07:04Z",
+      "annual_salary_mid": 1224500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000871687",
+      "title": "Reporting Analyst",
+      "company": "Vindhya Consulting",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000871687",
+      "created_at": "2026-12-12T04:51:07Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000824382",
+      "title": "Data Analyst",
+      "company": "Deccan Data Works",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000824382",
+      "created_at": "2026-12-12T04:03:41Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002681599",
+      "title": "Data Analyst",
+      "company": "Coromandel Foods",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002681599",
+      "created_at": "2026-12-12T04:02:11Z",
+      "annual_salary_mid": 1484500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000144420",
+      "title": "Senior Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000144420",
+      "created_at": "2026-12-12T03:13:34Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000894377",
+      "title": "Data Analyst",
+      "company": "Ganga HealthTech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000894377",
+      "created_at": "2026-12-12T01:17:36Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001159380",
+      "title": "Data Analyst",
+      "company": "Coromandel Foods",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001159380",
+      "created_at": "2026-12-12T00:51:31Z",
+      "annual_salary_mid": 1546500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002568491",
+      "title": "Data Analyst",
+      "company": "Aravalli Mobility",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002568491",
+      "created_at": "2026-12-11T23:52:18Z",
+      "annual_salary_mid": 1131000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002046080",
+      "title": "Data Analyst",
+      "company": "Indus Fintech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002046080",
+      "created_at": "2026-12-11T21:38:18Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001756551",
+      "title": "Data Analyst",
+      "company": "Tapti Payments",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001756551",
+      "created_at": "2026-12-11T20:23:48Z",
+      "annual_salary_mid": 1306500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000597633",
+      "title": "Business Intelligence Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000597633",
+      "created_at": "2026-12-11T19:59:26Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000374889",
+      "title": "Data Analyst",
+      "company": "Godavari Energy",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000374889",
+      "created_at": "2026-12-11T17:09:47Z",
+      "annual_salary_mid": 935000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002574457",
+      "title": "Data Analyst",
+      "company": "Ganga HealthTech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002574457",
+      "created_at": "2026-12-11T13:22:02Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000747573",
+      "title": "Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000747573",
+      "created_at": "2026-12-11T13:06:53Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001784563",
+      "title": "Reporting Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001784563",
+      "created_at": "2026-12-11T13:05:27Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000337496",
+      "title": "Reporting Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000337496",
+      "created_at": "2026-12-11T11:41:37Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002738396",
+      "title": "Data Analyst - Marketing",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002738396",
+      "created_at": "2026-12-11T10:53:54Z",
+      "annual_salary_mid": 957000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001626887",
+      "title": "Data Analyst",
+      "company": "Tapti Payments",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001626887",
+      "created_at": "2026-12-11T10:17:34Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001354366",
+      "title": "Data Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001354366",
+      "created_at": "2026-12-11T07:47:21Z",
+      "annual_salary_mid": 1020500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001071984",
+      "title": "Data Analyst",
+      "company": "Brahmaputra Media",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001071984",
+      "created_at": "2026-12-11T05:18:32Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000178830",
+      "title": "Senior Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000178830",
+      "created_at": "2026-12-11T04:43:40Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000159720",
+      "title": "Business Intelligence Analyst",
+      "company": "Malabar Logistics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000159720",
+      "created_at": "2026-12-11T00:34:39Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001764479",
+      "title": "Junior Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001764479",
+      "created_at": "2026-12-10T22:14:27Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000110669",
+      "title": "Reporting Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000110669",
+      "created_at": "2026-12-10T21:43:28Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002239442",
+      "title": "Senior Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002239442",
+      "created_at": "2026-12-10T20:39:27Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000558399",
+      "title": "Data Analyst",
+      "company": "Deccan Data Works",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000558399",
+      "created_at": "2026-12-10T19:51:24Z",
+      "annual_salary_mid": 1236000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000620074",
+      "title": "Product Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000620074",
+      "created_at": "2026-12-10T19:37:43Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002788001",
+      "title": "Data Analyst",
+      "company": "Vindhya Consulting",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002788001",
+      "created_at": "2026-12-10T18:15:10Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002523365",
+      "title": "Junior Data Analyst",
+      "company": "Malabar Logistics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002523365",
+      "created_at": "2026-12-10T17:06:15Z",
+      "annual_salary_mid": 922500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001388005",
+      "title": "Business Intelligence Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001388005",
+      "created_at": "2026-12-10T13:05:32Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001102742",
+      "title": "Lead Data Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001102742",
+      "created_at": "2026-12-10T12:43:26Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4500464336",
+      "title": "Data Analytics Associate",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4500464336",
+      "created_at": "2026-12-10T11:09:11Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000668003",
+      "title": "Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000668003",
+      "created_at": "2026-12-10T09:33:56Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001029634",
+      "title": "Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001029634",
+      "created_at": "2026-12-10T09:10:06Z",
+      "annual_salary_mid": 1340400.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002301834",
+      "title": "Senior Data Analyst",
+      "company": "Ganga HealthTech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002301834",
+      "created_at": "2026-12-10T07:46:27Z",
+      "annual_salary_mid": 1818000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000506648",
+      "title": "Data Analytics Associate",
+      "company": "Ganga HealthTech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000506648",
+      "created_at": "2026-12-10T06:54:17Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002689949",
+      "title": "Data Analyst Intern",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002689949",
+      "created_at": "2026-12-10T04:30:24Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000510234",
+      "title": "Data Analyst",
+      "company": "Ganga HealthTech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000510234",
+      "created_at": "2026-12-10T03:17:15Z",
+      "annual_salary_mid": 1490000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000640952",
+      "title": "Lead Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000640952",
+      "created_at": "2026-12-10T02:02:11Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002315530",
+      "title": "Business Intelligence Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002315530",
+      "created_at": "2026-12-09T23:00:36Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002010006",
+      "title": "Data Analyst",
+      "company": "Coromandel Foods",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002010006",
+      "created_at": "2026-12-09T21:01:03Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002059307",
+      "title": "Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002059307",
+      "created_at": "2026-12-09T15:58:45Z",
+      "annual_salary_mid": 1015560.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000902428",
+      "title": "Senior Data Analyst",
+      "company": "Konark Software",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000902428",
+      "created_at": "2026-12-09T13:56:50Z",
+      "annual_salary_mid": 154800.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002646275",
+      "title": "Data Analyst - Marketing",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002646275",
+      "created_at": "2026-12-09T13:29:30Z",
+      "annual_salary_mid": 1007864.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002324840",
+      "title": "Data Analyst",
+      "company": "Narmada Infra",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002324840",
+      "created_at": "2026-12-09T09:19:54Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000049709",
+      "title": "Data Analyst",
+      "company": "Tapti Payments",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000049709",
+      "created_at": "2026-12-09T09:15:24Z",
+      "annual_salary_mid": 1443500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000368785",
+      "title": "Business Intelligence Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000368785",
+      "created_at": "2026-12-09T07:34:37Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000408214",
+      "title": "Junior Data Analyst",
+      "company": "Malabar Logistics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000408214",
+      "created_at": "2026-12-09T06:13:52Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000702359",
+      "title": "Junior Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000702359",
+      "created_at": "2026-12-09T05:18:28Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001773856",
+      "title": "Senior Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001773856",
+      "created_at": "2026-12-09T03:33:54Z",
+      "annual_salary_mid": 1821600.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4501005109",
+      "title": "Senior Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4501005109",
+      "created_at": "2026-12-09T00:18:03Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000609871",
+      "title": "Product Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000609871",
+      "created_at": "2026-12-08T21:33:36Z",
+      "annual_salary_mid": 1471000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002478821",
+      "title": "Senior Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002478821",
+      "created_at": "2026-12-08T13:52:02Z",
+      "annual_salary_mid": 1691500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000360201",
+      "title": "Data Analyst - Marketing",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000360201",
+      "created_at": "2026-12-08T11:40:15Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000856162",
+      "title": "Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000856162",
+      "created_at": "2026-12-08T10:04:34Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001645459",
+      "title": "Business Intelligence Analyst",
+      "company": "Indus Fintech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001645459",
+      "created_at": "2026-12-08T09:15:20Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000539972",
+      "title": "Senior Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000539972",
+      "created_at": "2026-12-08T06:37:58Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000225276",
+      "title": "Data Analyst Intern",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000225276",
+      "created_at": "2026-12-08T00:24:39Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002350546",
+      "title": "Reporting Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002350546",
+      "created_at": "2026-12-07T22:36:05Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000911011",
+      "title": "Senior Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000911011",
+      "created_at": "2026-12-07T21:02:49Z",
+      "annual_salary_mid": 1716000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001206044",
+      "title": "Data Analyst - Marketing",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001206044",
+      "created_at": "2026-12-07T20:53:16Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001213540",
+      "title": "Business Intelligence Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001213540",
+      "created_at": "2026-12-07T20:01:09Z",
+      "annual_salary_mid": 1324000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001480069",
+      "title": "Senior Data Analyst",
+      "company": "Sahyadri Insights",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001480069",
+      "created_at": "2026-12-07T19:53:53Z",
+      "annual_salary_mid": 1330000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002537055",
+      "title": "Reporting Analyst",
+      "company": "Sahyadri Insights",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002537055",
+      "created_at": "2026-12-07T19:08:00Z",
+      "annual_salary_mid": 875000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002706790",
+      "title": "Junior Data Analyst",
+      "company": "Aravalli Mobility",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002706790",
+      "created_at": "2026-12-07T18:58:39Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001169194",
+      "title": "Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001169194",
+      "created_at": "2026-12-07T16:18:54Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001843117",
+      "title": "Data Analyst",
+      "company": "Indus Fintech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001843117",
+      "created_at": "2026-12-07T12:21:19Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000120489",
+      "title": "Senior Data Analyst",
+      "company": "Malabar Logistics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000120489",
+      "created_at": "2026-12-07T10:52:13Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001459812",
+      "title": "Business Intelligence Analyst",
+      "company": "Indus Fintech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001459812",
+      "created_at": "2026-12-07T08:42:43Z",
+      "annual_salary_mid": 1149500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001019570",
+      "title": "Product Data Analyst",
+      "company": "Indus Fintech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001019570",
+      "created_at": "2026-12-07T08:12:48Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000663945",
+      "title": "Data Analyst",
+      "company": "Deccan Data Works",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000663945",
+      "created_at": "2026-12-07T07:24:52Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002132903",
+      "title": "Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002132903",
+      "created_at": "2026-12-07T07:17:35Z",
+      "annual_salary_mid": 1472500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000656719",
+      "title": "Data Analytics Associate",
+      "company": "Indus Fintech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000656719",
+      "created_at": "2026-12-07T05:27:21Z",
+      "annual_salary_mid": 1107000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001349564",
+      "title": "Data Analyst",
+      "company": "Indus Fintech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001349564",
+      "created_at": "2026-12-07T05:04:02Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001822277",
+      "title": "Data Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001822277",
+      "created_at": "2026-12-07T04:33:43Z",
+      "annual_salary_mid": 1344500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000317886",
+      "title": "Data Analytics Associate",
+      "company": "Deccan Data Works",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000317886",
+      "created_at": "2026-12-07T02:17:18Z",
+      "annual_salary_mid": 1301400.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002467441",
+      "title": "Junior Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002467441",
+      "created_at": "2026-12-07T01:03:51Z",
+      "annual_salary_mid": 618280.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000455721",
+      "title": "Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000455721",
+      "created_at": "2026-12-07T00:36:12Z",
+      "annual_salary_mid": 908400.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000740957",
+      "title": "Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000740957",
+      "created_at": "2026-12-06T19:37:14Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002543926",
+      "title": "Reporting Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002543926",
+      "created_at": "2026-12-06T19:13:31Z",
+      "annual_salary_mid": 1152600.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000682058",
+      "title": "Product Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000682058",
+      "created_at": "2026-12-06T17:38:42Z",
+      "annual_salary_mid": 1008000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001286831",
+      "title": "Data Analyst",
+      "company": "Indus Fintech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001286831",
+      "created_at": "2026-12-06T17:05:33Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002021571",
+      "title": "Product Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002021571",
+      "created_at": "2026-12-06T16:37:41Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002051251",
+      "title": "Data Analyst",
+      "company": "Indus Fintech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002051251",
+      "created_at": "2026-12-06T16:23:16Z",
+      "annual_salary_mid": 1115000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001413011",
+      "title": "Data Analyst",
+      "company": "Vindhya Consulting",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001413011",
+      "created_at": "2026-12-06T15:22:11Z",
+      "annual_salary_mid": 1473000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001432022",
+      "title": "Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001432022",
+      "created_at": "2026-12-06T14:34:48Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002029454",
+      "title": "Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002029454",
+      "created_at": "2026-12-06T13:37:37Z",
+      "annual_salary_mid": 772000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000298463",
+      "title": "Senior Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000298463",
+      "created_at": "2026-12-06T09:14:05Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001184862",
+      "title": "Product Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001184862",
+      "created_at": "2026-12-06T04:11:04Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002330966",
+      "title": "Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002330966",
+      "created_at": "2026-12-06T01:21:53Z",
+      "annual_salary_mid": 1421784.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001812104",
+      "title": "Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001812104",
+      "created_at": "2026-12-05T21:07:10Z",
+      "annual_salary_mid": 1289704.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000433848",
+      "title": "Data Analyst",
+      "company": "Ganga HealthTech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000433848",
+      "created_at": "2026-12-05T17:54:31Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000764060",
+      "title": "Reporting Analyst",
+      "company": "Ganga HealthTech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000764060",
+      "created_at": "2026-12-05T14:51:35Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000771022",
+      "title": "Senior Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000771022",
+      "created_at": "2026-12-05T14:11:26Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000102514",
+      "title": "Data Analyst",
+      "company": "Vindhya Consulting",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000102514",
+      "created_at": "2026-12-05T13:46:40Z",
+      "annual_salary_mid": 1090500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002190447",
+      "title": "Data Analyst",
+      "company": "Aravalli Mobility",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002190447",
+      "created_at": "2026-12-05T13:19:21Z",
+      "annual_salary_mid": 999000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000118369",
+      "title": "Reporting Analyst",
+      "company": "Coromandel Foods",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000118369",
+      "created_at": "2026-12-05T12:35:34Z",
+      "annual_salary_mid": 898000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001692039",
+      "title": "Data Analytics Associate",
+      "company": "Deccan Data Works",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001692039",
+      "created_at": "2026-12-05T12:33:30Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002400867",
+      "title": "Data Analyst",
+      "company": "Sahyadri Insights",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002400867",
+      "created_at": "2026-12-05T08:16:18Z",
+      "annual_salary_mid": 1300500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000820670",
+      "title": "Junior Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000820670",
+      "created_at": "2026-12-05T06:30:40Z",
+      "annual_salary_mid": 874000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001325062",
+      "title": "Junior Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001325062",
+      "created_at": "2026-12-05T06:12:30Z",
+      "annual_salary_mid": 877800.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001680030",
+      "title": "Data Analyst",
+      "company": "Sahyadri Insights",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001680030",
+      "created_at": "2026-12-05T04:14:29Z",
+      "annual_salary_mid": 876000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001561460",
+      "title": "Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001561460",
+      "created_at": "2026-12-05T03:49:45Z",
+      "annual_salary_mid": 1233000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001958995",
+      "title": "Data Analyst - Marketing",
+      "company": "Ganga HealthTech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001958995",
+      "created_at": "2026-12-05T02:48:24Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4502827300",
+      "title": "Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4502827300",
+      "created_at": "2026-12-05T02:19:26Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001173552",
+      "title": "Data Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001173552",
+      "created_at": "2026-12-04T21:49:47Z",
+      "annual_salary_mid": 923500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001506107",
+      "title": "Junior Data Analyst",
+      "company": "Coromandel Foods",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001506107",
+      "created_at": "2026-12-04T20:41:25Z",
+      "annual_salary_mid": 744328.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000484142",
+      "title": "Product Data Analyst",
+      "company": "Vindhya Consulting",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000484142",
+      "created_at": "2026-12-04T17:24:45Z",
+      "annual_salary_mid": 1051000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002584773",
+      "title": "Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002584773",
+      "created_at": "2026-12-04T12:15:55Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000036702",
+      "title": "Data Analyst",
+      "company": "Godavari Energy",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000036702",
+      "created_at": "2026-12-04T04:38:49Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001270342",
+      "title": "Reporting Analyst",
+      "company": "Brahmaputra Media",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001270342",
+      "created_at": "2026-12-04T03:49:33Z",
+      "annual_salary_mid": 1043000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001850876",
+      "title": "Junior Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001850876",
+      "created_at": "2026-12-04T02:46:03Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000674936",
+      "title": "Data Analyst",
+      "company": "Konark Software",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000674936",
+      "created_at": "2026-12-04T00:28:54Z",
+      "annual_salary_mid": 994500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002498986",
+      "title": "Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002498986",
+      "created_at": "2026-12-03T23:18:11Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001710704",
+      "title": "Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001710704",
+      "created_at": "2026-12-03T22:19:14Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002167161",
+      "title": "Junior Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002167161",
+      "created_at": "2026-12-03T18:57:09Z",
+      "annual_salary_mid": 934000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001189200",
+      "title": "Senior Data Analyst",
+      "company": "Deccan Data Works",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001189200",
+      "created_at": "2026-12-03T14:10:14Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000717816",
+      "title": "Data Analyst",
+      "company": "Malabar Logistics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000717816",
+      "created_at": "2026-12-03T13:58:01Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000016369",
+      "title": "Data Analyst - Marketing",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000016369",
+      "created_at": "2026-12-03T12:35:33Z",
+      "annual_salary_mid": 1495208.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000202202",
+      "title": "Business Intelligence Analyst",
+      "company": "Malabar Logistics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000202202",
+      "created_at": "2026-12-03T05:19:58Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000260106",
+      "title": "Reporting Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000260106",
+      "created_at": "2026-12-03T05:04:41Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000963795",
+      "title": "Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000963795",
+      "created_at": "2026-12-03T02:28:39Z",
+      "annual_salary_mid": 1110000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002399072",
+      "title": "Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002399072",
+      "created_at": "2026-12-03T02:07:58Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002185385",
+      "title": "Lead Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002185385",
+      "created_at": "2026-12-03T01:57:37Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000158048",
+      "title": "Junior Data Analyst",
+      "company": "Deccan Data Works",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000158048",
+      "created_at": "2026-12-02T21:55:18Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001923687",
+      "title": "Data Analyst",
+      "company": "Indus Fintech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001923687",
+      "created_at": "2026-12-02T21:45:08Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002448871",
+      "title": "Senior Data Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002448871",
+      "created_at": "2026-12-02T20:53:11Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001574604",
+      "title": "Senior Data Analyst",
+      "company": "Vindhya Consulting",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001574604",
+      "created_at": "2026-12-02T19:53:24Z",
+      "annual_salary_mid": 1503500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000840621",
+      "title": "Reporting Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000840621",
+      "created_at": "2026-12-02T18:09:24Z",
+      "annual_salary_mid": 958048.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4501292418",
+      "title": "Data Analyst",
+      "company": "Godavari Energy",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4501292418",
+      "created_at": "2026-12-02T13:06:54Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000690259",
+      "title": "Data Analyst - Marketing",
+      "company": "Indus Fintech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000690259",
+      "created_at": "2026-12-02T10:02:21Z",
+      "annual_salary_mid": 1363000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002504301",
+      "title": "Product Data Analyst",
+      "company": "Malabar Logistics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002504301",
+      "created_at": "2026-12-02T09:30:24Z",
+      "annual_salary_mid": 1004500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002726033",
+      "title": "Junior Data Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002726033",
+      "created_at": "2026-12-02T05:16:22Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001261503",
+      "title": "Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001261503",
+      "created_at": "2026-12-02T02:30:32Z",
+      "annual_salary_mid": 1245000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000356292",
+      "title": "Reporting Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000356292",
+      "created_at": "2026-12-01T23:44:35Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000779778",
+      "title": "Lead Data Analyst",
+      "company": "Vindhya Consulting",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000779778",
+      "created_at": "2026-12-01T22:05:36Z",
+      "annual_salary_mid": 1650500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002561114",
+      "title": "Data Analyst",
+      "company": "Aravalli Mobility",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002561114",
+      "created_at": "2026-12-01T22:00:06Z",
+      "annual_salary_mid": 102250.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001243338",
+      "title": "Data Analyst - Marketing",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001243338",
+      "created_at": "2026-12-01T18:13:47Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001470308",
+      "title": "Data Analyst Intern",
+      "company": "Sahyadri Insights",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001470308",
+      "created_at": "2026-12-01T17:50:31Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001664889",
+      "title": "Data Analyst",
+      "company": "Indus Fintech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001664889",
+      "created_at": "2026-12-01T16:20:44Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001321725",
+      "title": "Business Intelligence Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001321725",
+      "created_at": "2026-12-01T14:46:48Z",
+      "annual_salary_mid": 1090000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001996310",
+      "title": "Product Data Analyst",
+      "company": "Ganga HealthTech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001996310",
+      "created_at": "2026-12-01T06:00:48Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4501535658",
+      "title": "Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4501535658",
+      "created_at": "2026-12-01T05:26:51Z",
+      "annual_salary_mid": 1390500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001659082",
+      "title": "Senior Data Analyst",
+      "company": "Vindhya Consulting",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001659082",
+      "created_at": "2026-12-01T02:43:46Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002170351",
+      "title": "Reporting Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002170351",
+      "created_at": "2026-12-01T02:19:57Z",
+      "annual_salary_mid": 1369500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001231073",
+      "title": "Data Analyst",
+      "company": "Ganga HealthTech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001231073",
+      "created_at": "2026-12-01T01:37:56Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000093070",
+      "title": "Data Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000093070",
+      "created_at": "2026-12-01T00:16:20Z",
+      "annual_salary_mid": 962500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000002435",
+      "title": "Junior Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000002435",
+      "created_at": "2026-11-30T23:16:02Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002355314",
+      "title": "Product Data Analyst",
+      "company": "Konark Software",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002355314",
+      "created_at": "2026-11-30T18:07:46Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4500735627",
+      "title": "Data Analyst",
+      "company": "Konark Software",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4500735627",
+      "created_at": "2026-11-30T14:23:51Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001484603",
+      "title": "Data Analyst",
+      "company": "Deccan Data Works",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001484603",
+      "created_at": "2026-11-30T14:07:25Z",
+      "annual_salary_mid": 1440500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4500249835",
+      "title": "Data Analyst",
+      "company": "Malabar Logistics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4500249835",
+      "created_at": "2026-11-30T13:55:00Z",
+      "annual_salary_mid": 1194000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002626442",
+      "title": "Data Analyst - Marketing",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002626442",
+      "created_at": "2026-11-30T12:26:02Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001437768",
+      "title": "Product Data Analyst",
+      "company": "Narmada Infra",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001437768",
+      "created_at": "2026-11-30T11:27:10Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4500422839",
+      "title": "Reporting Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4500422839",
+      "created_at": "2026-11-30T10:04:51Z",
+      "annual_salary_mid": 1093500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000213512",
+      "title": "Data Analyst Intern",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000213512",
+      "created_at": "2026-11-30T10:03:05Z",
+      "annual_salary_mid": 379496.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001308455",
+      "title": "Data Analyst Intern",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001308455",
+      "created_at": "2026-11-30T06:13:15Z",
+      "annual_salary_mid": 446500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002339842",
+      "title": "Data Analyst - Marketing",
+      "company": "Indus Fintech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002339842",
+      "created_at": "2026-11-30T06:11:30Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002619225",
+      "title": "Senior Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002619225",
+      "created_at": "2026-11-30T02:57:44Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000882679",
+      "title": "Product Data Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000882679",
+      "created_at": "2026-11-30T01:40:24Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001128319",
+      "title": "Senior Data Analyst",
+      "company": "Malabar Logistics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001128319",
+      "created_at": "2026-11-29T23:26:59Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4500854427",
+      "title": "Data Analyst",
+      "company": "Sahyadri Insights",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4500854427",
+      "created_at": "2026-11-29T23:17:41Z",
+      "annual_salary_mid": 1033500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001936688",
+      "title": "Senior Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001936688",
+      "created_at": "2026-11-29T22:17:11Z",
+      "annual_salary_mid": 1898832.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001525496",
+      "title": "Data Analytics Associate",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001525496",
+      "created_at": "2026-11-29T20:00:37Z",
+      "annual_salary_mid": 1011500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000522002",
+      "title": "Senior Data Analyst",
+      "company": "Deccan Data Works",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000522002",
+      "created_at": "2026-11-29T18:43:26Z",
+      "annual_salary_mid": 1298000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000721037",
+      "title": "Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000721037",
+      "created_at": "2026-11-29T13:36:33Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001116193",
+      "title": "Data Analyst - Marketing",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001116193",
+      "created_at": "2026-11-29T13:27:28Z",
+      "annual_salary_mid": 1397240.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001122195",
+      "title": "Data Analyst",
+      "company": "Deccan Data Works",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001122195",
+      "created_at": "2026-11-29T10:57:29Z",
+      "annual_salary_mid": 928000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002077119",
+      "title": "Product Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002077119",
+      "created_at": "2026-11-29T10:01:44Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001040929",
+      "title": "Data Analytics Associate",
+      "company": "Godavari Energy",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001040929",
+      "created_at": "2026-11-29T01:02:55Z",
+      "annual_salary_mid": 1069200.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002287790",
+      "title": "Data Analyst",
+      "company": "Aravalli Mobility",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002287790",
+      "created_at": "2026-11-28T23:33:16Z",
+      "annual_salary_mid": 1464000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001500540",
+      "title": "Data Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001500540",
+      "created_at": "2026-11-28T19:49:05Z",
+      "annual_salary_mid": 1598500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002217297",
+      "title": "Business Intelligence Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002217297",
+      "created_at": "2026-11-28T18:18:34Z",
+      "annual_salary_mid": 1165944.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000401718",
+      "title": "Business Intelligence Analyst",
+      "company": "Godavari Energy",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000401718",
+      "created_at": "2026-11-28T14:11:49Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002555422",
+      "title": "Junior Data Analyst",
+      "company": "Deccan Data Works",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002555422",
+      "created_at": "2026-11-28T14:06:56Z",
+      "annual_salary_mid": 736000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4501448895",
+      "title": "Data Analyst - Marketing",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4501448895",
+      "created_at": "2026-11-28T10:25:13Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000833717",
+      "title": "Junior Data Analyst",
+      "company": "Malabar Logistics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000833717",
+      "created_at": "2026-11-28T01:45:52Z",
+      "annual_salary_mid": 1034500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001277060",
+      "title": "Data Analyst - Marketing",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001277060",
+      "created_at": "2026-11-27T23:05:06Z",
+      "annual_salary_mid": 939500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000346663",
+      "title": "Junior Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000346663",
+      "created_at": "2026-11-27T14:57:48Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002114209",
+      "title": "Business Intelligence Analyst",
+      "company": "Aravalli Mobility",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002114209",
+      "created_at": "2026-11-27T11:28:46Z",
+      "annual_salary_mid": 1496000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000864095",
+      "title": "Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000864095",
+      "created_at": "2026-11-27T09:10:14Z",
+      "annual_salary_mid": 1230000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002529211",
+      "title": "Business Intelligence Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002529211",
+      "created_at": "2026-11-27T07:07:15Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001008605",
+      "title": "Data Analytics Associate",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001008605",
+      "created_at": "2026-11-26T14:56:20Z",
+      "annual_salary_mid": 1560208.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000552981",
+      "title": "Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000552981",
+      "created_at": "2026-11-26T13:19:03Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000066074",
+      "title": "Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000066074",
+      "created_at": "2026-11-26T11:11:25Z",
+      "annual_salary_mid": 1510080.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000244506",
+      "title": "Data Analyst - Marketing",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000244506",
+      "created_at": "2026-11-26T03:06:59Z",
+      "annual_salary_mid": 864500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000942508",
+      "title": "Data Analyst",
+      "company": "Vindhya Consulting",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000942508",
+      "created_at": "2026-11-26T01:33:18Z",
+      "annual_salary_mid": 848000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000041696",
+      "title": "Data Analyst - Marketing",
+      "company": "Coromandel Foods",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000041696",
+      "created_at": "2026-11-26T00:02:58Z",
+      "annual_salary_mid": 1251500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002637931",
+      "title": "Lead Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002637931",
+      "created_at": "2026-11-25T23:29:22Z",
+      "annual_salary_mid": 2057744.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000481974",
+      "title": "Product Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000481974",
+      "created_at": "2026-11-25T22:30:00Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000314136",
+      "title": "Reporting Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000314136",
+      "created_at": "2026-11-25T19:31:48Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001885402",
+      "title": "Senior Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001885402",
+      "created_at": "2026-11-25T10:53:32Z",
+      "annual_salary_mid": 1284000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002602742",
+      "title": "Data Analyst - Marketing",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002602742",
+      "created_at": "2026-11-25T09:57:08Z",
+      "annual_salary_mid": 879000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001790654",
+      "title": "Reporting Analyst",
+      "company": "Malabar Logistics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001790654",
+      "created_at": "2026-11-25T07:10:24Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002221128",
+      "title": "Data Analyst",
+      "company": "Tapti Payments",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002221128",
+      "created_at": "2026-11-25T01:57:02Z",
+      "annual_salary_mid": 1052500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001490143",
+      "title": "Business Intelligence Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001490143",
+      "created_at": "2026-11-25T00:03:43Z",
+      "annual_salary_mid": 1515500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000794052",
+      "title": "Senior Data Analyst",
+      "company": "Tapti Payments",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000794052",
+      "created_at": "2026-11-24T19:28:29Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001925224",
+      "title": "Senior Data Analyst",
+      "company": "Deccan Data Works",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001925224",
+      "created_at": "2026-11-24T16:49:39Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002121052",
+      "title": "Business Intelligence Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002121052",
+      "created_at": "2026-11-24T15:16:27Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001976220",
+      "title": "Business Intelligence Analyst",
+      "company": "Malabar Logistics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001976220",
+      "created_at": "2026-11-24T14:27:17Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001423773",
+      "title": "Data Analytics Associate",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001423773",
+      "created_at": "2026-11-24T08:52:23Z",
+      "annual_salary_mid": 1219000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002455496",
+      "title": "Data Analyst Intern",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002455496",
+      "created_at": "2026-11-24T08:12:02Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001603336",
+      "title": "Lead Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001603336",
+      "created_at": "2026-11-24T04:55:51Z",
+      "annual_salary_mid": 1339500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002838857",
+      "title": "Lead Data Analyst",
+      "company": "Malabar Logistics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002838857",
+      "created_at": "2026-11-24T03:58:20Z",
+      "annual_salary_mid": 2316000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001876269",
+      "title": "Data Analytics Associate",
+      "company": "Narmada Infra",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001876269",
+      "created_at": "2026-11-24T03:24:56Z",
+      "annual_salary_mid": 1187056.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002741099",
+      "title": "Data Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002741099",
+      "created_at": "2026-11-24T00:11:35Z",
+      "annual_salary_mid": 849500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001802466",
+      "title": "Junior Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001802466",
+      "created_at": "2026-11-23T18:19:37Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000592205",
+      "title": "Data Analytics Associate",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000592205",
+      "created_at": "2026-11-23T16:53:18Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000417759",
+      "title": "Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000417759",
+      "created_at": "2026-11-23T12:31:05Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002360965",
+      "title": "Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002360965",
+      "created_at": "2026-11-23T10:49:25Z",
+      "annual_salary_mid": 1178000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002849943",
+      "title": "Business Intelligence Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002849943",
+      "created_at": "2026-11-23T02:39:40Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002812496",
+      "title": "Business Intelligence Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002812496",
+      "created_at": "2026-11-23T01:28:54Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002293863",
+      "title": "Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002293863",
+      "created_at": "2026-11-23T01:16:12Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001676703",
+      "title": "Senior Data Analyst",
+      "company": "Deccan Data Works",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001676703",
+      "created_at": "2026-11-22T22:20:22Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001367590",
+      "title": "Data Analyst",
+      "company": "Narmada Infra",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001367590",
+      "created_at": "2026-11-22T18:55:10Z",
+      "annual_salary_mid": 921000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001884325",
+      "title": "Senior Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001884325",
+      "created_at": "2026-11-22T07:22:49Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4501338545",
+      "title": "Junior Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4501338545",
+      "created_at": "2026-11-21T21:52:59Z",
+      "annual_salary_mid": 705000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001994080",
+      "title": "Data Analyst",
+      "company": "Brahmaputra Media",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001994080",
+      "created_at": "2026-11-21T21:17:26Z",
+      "annual_salary_mid": 816500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002713669",
+      "title": "Reporting Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002713669",
+      "created_at": "2026-11-21T19:22:02Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000996656",
+      "title": "Data Analyst",
+      "company": "Aravalli Mobility",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000996656",
+      "created_at": "2026-11-21T18:10:07Z",
+      "annual_salary_mid": 1411500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001727556",
+      "title": "Data Analyst",
+      "company": "Konark Software",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001727556",
+      "created_at": "2026-11-21T16:00:00Z",
+      "annual_salary_mid": 1218600.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001375399",
+      "title": "Business Intelligence Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001375399",
+      "created_at": "2026-11-21T10:18:30Z",
+      "annual_salary_mid": 960000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002665730",
+      "title": "Senior Data Analyst",
+      "company": "Godavari Energy",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002665730",
+      "created_at": "2026-11-21T10:06:33Z",
+      "annual_salary_mid": 1913000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4501591583",
+      "title": "Senior Data Analyst",
+      "company": "Indus Fintech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4501591583",
+      "created_at": "2026-11-20T20:44:26Z",
+      "annual_salary_mid": 1388000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000268370",
+      "title": "Senior Data Analyst",
+      "company": "Ganga HealthTech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000268370",
+      "created_at": "2026-11-20T16:14:55Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000306190",
+      "title": "Data Analyst",
+      "company": "Godavari Energy",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000306190",
+      "created_at": "2026-11-20T08:50:03Z",
+      "annual_salary_mid": 1064000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002389384",
+      "title": "Lead Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002389384",
+      "created_at": "2026-11-19T17:16:25Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000986250",
+      "title": "Junior Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000986250",
+      "created_at": "2026-11-19T17:14:15Z",
+      "annual_salary_mid": 750000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002073465",
+      "title": "Business Intelligence Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002073465",
+      "created_at": "2026-11-19T14:37:35Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000386717",
+      "title": "Reporting Analyst",
+      "company": "Indus Fintech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000386717",
+      "created_at": "2026-11-19T11:22:31Z",
+      "annual_salary_mid": 1114000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001653287",
+      "title": "Data Analyst",
+      "company": "Indus Fintech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001653287",
+      "created_at": "2026-11-19T08:35:16Z",
+      "annual_salary_mid": 1043000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000084502",
+      "title": "Lead Data Analyst",
+      "company": "Malabar Logistics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000084502",
+      "created_at": "2026-11-18T20:21:42Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4501095379",
+      "title": "Business Intelligence Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4501095379",
+      "created_at": "2026-11-18T06:48:12Z",
+      "annual_salary_mid": 1177500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002783004",
+      "title": "Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002783004",
+      "created_at": "2026-11-18T06:23:14Z",
+      "annual_salary_mid": 1292000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001555199",
+      "title": "Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001555199",
+      "created_at": "2026-11-18T03:45:18Z",
+      "annual_salary_mid": 1420500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002797691",
+      "title": "Data Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002797691",
+      "created_at": "2026-11-17T23:34:47Z",
+      "annual_salary_mid": 1500928.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000134840",
+      "title": "Data Analyst",
+      "company": "Sahyadri Insights",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000134840",
+      "created_at": "2026-11-17T15:25:40Z",
+      "annual_salary_mid": 1415000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002807472",
+      "title": "Senior Data Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002807472",
+      "created_at": "2026-11-17T04:42:13Z",
+      "annual_salary_mid": 1156000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001631773",
+      "title": "Data Analyst",
+      "company": "Brahmaputra Media",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001631773",
+      "created_at": "2026-11-16T15:08:37Z",
+      "annual_salary_mid": 1108800.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001380817",
+      "title": "Data Analyst",
+      "company": "Vindhya Consulting",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001380817",
+      "created_at": "2026-11-16T14:19:00Z",
+      "annual_salary_mid": 1108200.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001333174",
+      "title": "Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001333174",
+      "created_at": "2026-11-16T07:22:05Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002438117",
+      "title": "Data Analyst Intern",
+      "company": "Sahyadri Insights",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002438117",
+      "created_at": "2026-11-16T06:12:51Z",
+      "annual_salary_mid": 304000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002657964",
+      "title": "Business Intelligence Analyst",
+      "company": "Deccan Data Works",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002657964",
+      "created_at": "2026-11-16T02:47:34Z",
+      "annual_salary_mid": 1483500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000025150",
+      "title": "Junior Data Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000025150",
+      "created_at": "2026-11-16T00:11:13Z",
+      "annual_salary_mid": 788500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001138873",
+      "title": "Business Intelligence Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001138873",
+      "created_at": "2026-11-15T18:54:59Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002255440",
+      "title": "Senior Data Analyst",
+      "company": "Konark Software",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002255440",
+      "created_at": "2026-11-15T18:11:17Z",
+      "annual_salary_mid": 1806000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001942169",
+      "title": "Data Analytics Associate",
+      "company": "Deccan Data Works",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001942169",
+      "created_at": "2026-11-15T16:41:28Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001301158",
+      "title": "Data Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001301158",
+      "created_at": "2026-11-15T12:59:25Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002090636",
+      "title": "Senior Data Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002090636",
+      "created_at": "2026-11-15T02:08:31Z",
+      "annual_salary_mid": 1370400.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4500579322",
+      "title": "Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4500579322",
+      "created_at": "2026-11-14T18:45:15Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001514634",
+      "title": "Data Analyst",
+      "company": "Nilgiri Systems",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001514634",
+      "created_at": "2026-11-14T07:21:33Z",
+      "annual_salary_mid": 1227000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001400674",
+      "title": "Junior Data Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001400674",
+      "created_at": "2026-11-14T05:27:48Z",
+      "annual_salary_mid": 910800.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000166908",
+      "title": "Senior Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000166908",
+      "created_at": "2026-11-14T04:58:10Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000643004",
+      "title": "Data Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000643004",
+      "created_at": "2026-11-14T02:48:30Z",
+      "annual_salary_mid": 1360000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4000196222",
+      "title": "Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4000196222",
+      "created_at": "2026-11-14T00:17:55Z",
+      "annual_salary_mid": 1150000.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4002241616",
+      "title": "Business Intelligence Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002241616",
+      "created_at": "2026-11-13T05:12:00Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002160407",
+      "title": "Senior Data Analyst",
+      "company": "Indus Fintech",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002160407",
+      "created_at": "2026-11-13T03:55:28Z",
+      "annual_salary_mid": 1637500.0,
+      "salary_currency": "INR"
+    },
+    {
+      "posting_id": "mock:4001152498",
+      "title": "Data Analyst",
+      "company": "Kaveri Analytics",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001152498",
+      "created_at": "2026-11-12T20:37:10Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002755917",
+      "title": "Data Analyst",
+      "company": "Saffron Retail Labs",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4002755917",
+      "created_at": "2026-11-12T18:05:55Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001068540",
+      "title": "Business Intelligence Analyst",
+      "company": "Narmada Infra",
+      "location": "Bangalore, Karnataka, India",
+      "url": "https://example.invalid/mock-job/4001068540",
+      "created_at": "2026-11-12T16:51:55Z",
+      "annual_salary_mid": 1219000.0,
+      "salary_currency": "INR"
+    }
+  ]
+}

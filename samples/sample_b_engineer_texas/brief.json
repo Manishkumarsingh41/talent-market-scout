@@ -1,0 +1,2582 @@
+{
+  "role": "Software Engineer",
+  "location": "Texas, United States",
+  "headline": "Software Engineer, Texas — talent market brief",
+  "summary": "Using demo (mock) data, 237 relevant Software Engineer postings were found in Texas, United States over the last 30 days, from 16 employers. Median advertised pay is $165k per year ($116k to $191k for the middle 50%), and 49% of postings publish pay. Employers most often ask for Python, AWS and JavaScript.",
+  "insights": [
+    {
+      "dimension": "demand",
+      "finding": "237 relevant postings from the last 30 days remained after removing 13 duplicates; the demo jobs source reported 364 matching ads for 'Software Engineer'.",
+      "confidence": "High",
+      "supporting_postings": 237,
+      "explanation": "Shows how much live demand there is for this profile in Texas, United States.",
+      "fact_id": "F1",
+      "basis": "Count of fetched postings left after removing duplicate ids and re-posts and dropping titles that do not match a searched title variant; the API total is the 'count' field of the main title's search (not deduplicated).",
+      "example_posting_ids": [
+        "mock:4503135931",
+        "mock:4500255874",
+        "mock:4505742116"
+      ]
+    },
+    {
+      "dimension": "compensation",
+      "finding": "Median advertised pay is $165k per year, with the middle 50% between $116k and $191k (115 postings with published pay).",
+      "confidence": "High",
+      "supporting_postings": 115,
+      "explanation": "A band inside this range is in line with what competing employers advertise.",
+      "fact_id": "F2",
+      "basis": "Median and 25th/75th percentiles of annualised pay midpoints (USD) over postings with employer-published pay; estimated salaries and 3x-IQR outliers excluded (see compensation notes).",
+      "example_posting_ids": [
+        "mock:4503135931",
+        "mock:4505742116",
+        "mock:4001291894"
+      ]
+    },
+    {
+      "dimension": "compensation",
+      "finding": "49% of postings publish pay (115 of 237); 30 more show only an estimated salary.",
+      "confidence": "High",
+      "supporting_postings": 237,
+      "explanation": "Publishing a salary band can make the ad stand out, since most competitors do not.",
+      "fact_id": "F3",
+      "basis": "Postings with an employer-published salary divided by relevant postings.",
+      "example_posting_ids": [
+        "mock:4503135931",
+        "mock:4505742116",
+        "mock:4001291894"
+      ]
+    },
+    {
+      "dimension": "skills",
+      "finding": "The most requested skills are Python (117 postings), AWS (95 postings), JavaScript (87 postings), Java (86 postings), Docker (67 postings).",
+      "confidence": "High",
+      "supporting_postings": 117,
+      "explanation": "These should lead the job description and the screening criteria.",
+      "fact_id": "F4",
+      "basis": "Number of postings that mention each skill, counted once per posting, with spelling variants merged.",
+      "example_posting_ids": [
+        "mock:4503135931",
+        "mock:4001291894",
+        "mock:4005611267"
+      ]
+    },
+    {
+      "dimension": "skills",
+      "finding": "Python appears in 49% of postings (117 of 237).",
+      "confidence": "High",
+      "supporting_postings": 117,
+      "explanation": "Python is effectively a baseline requirement for this role.",
+      "fact_id": "F5",
+      "basis": "Postings mentioning Python divided by relevant postings.",
+      "example_posting_ids": [
+        "mock:4503135931",
+        "mock:4001291894",
+        "mock:4005611267"
+      ]
+    },
+    {
+      "dimension": "demand",
+      "finding": "16 employers are hiring; the most active are Lone Star Data Co (64), Bluebonnet Systems (42), Pecan Street Labs (27).",
+      "confidence": "High",
+      "supporting_postings": 237,
+      "explanation": "These are the employers the client competes with for the same candidates.",
+      "fact_id": "F6",
+      "basis": "Distinct non-empty employer names among relevant postings, with postings per employer.",
+      "example_posting_ids": [
+        "mock:4005611267",
+        "mock:4006336938",
+        "mock:4002108979"
+      ]
+    },
+    {
+      "dimension": "demand",
+      "finding": "70% of dated postings were published in the last 7 days (median age 4.9 days).",
+      "confidence": "High",
+      "supporting_postings": 237,
+      "explanation": "Fresh ads mean employers are hiring now rather than leaving old ads up.",
+      "fact_id": "F7",
+      "basis": "Share of postings with a creation date at most 7 days before the run; median of posting ages in days.",
+      "example_posting_ids": [
+        "mock:4503135931",
+        "mock:4500255874",
+        "mock:4505742116"
+      ]
+    },
+    {
+      "dimension": "demand",
+      "finding": "The most common advertised title is 'Software Engineer' (79 postings, 33%).",
+      "confidence": "High",
+      "supporting_postings": 79,
+      "explanation": "Using the title candidates already search for improves ad visibility.",
+      "fact_id": "F8",
+      "basis": "Most frequent exact job title among relevant postings.",
+      "example_posting_ids": [
+        "mock:4503135931",
+        "mock:4500255874",
+        "mock:4505742116"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Software Engineer",
+    "title_basis": "Advertised as 'Software Engineer' in 79 of 237 relevant postings.",
+    "salary_band": {
+      "currency": "USD",
+      "period": "annual",
+      "low": 116500.0,
+      "high": 190900.0,
+      "basis": "Middle 50% of 115 postings with published pay, annualised."
+    },
+    "salary_note": null,
+    "top_skills": [
+      "Python",
+      "AWS",
+      "JavaScript",
+      "Java",
+      "Docker"
+    ],
+    "top_skills_detail": [
+      {
+        "skill": "Python",
+        "postings": 117,
+        "share": 0.4937
+      },
+      {
+        "skill": "AWS",
+        "postings": 95,
+        "share": 0.4008
+      },
+      {
+        "skill": "JavaScript",
+        "postings": 87,
+        "share": 0.3671
+      },
+      {
+        "skill": "Java",
+        "postings": 86,
+        "share": 0.3629
+      },
+      {
+        "skill": "Docker",
+        "postings": 67,
+        "share": 0.2827
+      }
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "364 matching ads across 16 employers means candidates have options, so pay and ad quality will decide who hires.",
+    "confidence": "High"
+  },
+  "run_notes": {
+    "data_source": "mock",
+    "is_demo_data": true,
+    "evidence_status": "mock_demonstration_data",
+    "api_calls": 5,
+    "api_errors": 0,
+    "llm_mode": "offline (rule-based reasoner, no LLM calls)",
+    "questions_asked": [
+      {
+        "question": "'Engineer' can mean quite different jobs. Which kind of engineer are you hiring?",
+        "answer": "Software Engineer"
+      },
+      {
+        "question": "Should the search cover all of Texas, or a specific city?",
+        "answer": "All of Texas"
+      }
+    ],
+    "postings_fetched": 250,
+    "duplicates_removed": 13,
+    "irrelevant_filtered": 0,
+    "postings_analysed": 237,
+    "search_attempts": 1,
+    "broadening_steps": [],
+    "queries": [
+      "Attempt 1: 'Software Engineer' in Texas (pages 1-3, last 30 days) - 364 matching ads",
+      "Attempt 1: 'Software Developer' in Texas (page 1, last 30 days) - 62 matching ads",
+      "Attempt 1: 'Backend Engineer' in Texas (page 1, last 30 days) - 62 matching ads"
+    ],
+    "assumptions": [
+      "No seniority was given, so postings at all levels are included.",
+      "Annualised as hourly x 2,080, daily x 260, weekly x 52, monthly x 12.",
+      "45 salaries had no stated pay period; it was inferred from the amount (e.g. small values read as hourly).",
+      "30 postings only carried an estimated (predicted) salary rather than employer-published pay; excluded.",
+      "Hiring outlook classified by the 'many_employers' rule (thresholds in app/analysis/outlook.py); job ads only show demand, not candidate supply."
+    ],
+    "warnings": [],
+    "limited_sample": false,
+    "generated_at": "2026-12-12T10:48:38.323685Z"
+  },
+  "sources": [
+    {
+      "posting_id": "mock:4503135931",
+      "title": "Software Engineer",
+      "company": "Pioneer Grid",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4503135931",
+      "created_at": "2026-12-12T10:48:38Z",
+      "annual_salary_mid": 179192.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4500255874",
+      "title": "Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4500255874",
+      "created_at": "2026-12-12T10:48:38Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4505742116",
+      "title": "Software Engineer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4505742116",
+      "created_at": "2026-12-12T10:48:38Z",
+      "annual_salary_mid": 164632.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4506195407",
+      "title": "Backend Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4506195407",
+      "created_at": "2026-12-12T10:48:38Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001133880",
+      "title": "Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001133880",
+      "created_at": "2026-12-12T08:38:54Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001291894",
+      "title": "Backend Engineer",
+      "company": "Red River Health",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001291894",
+      "created_at": "2026-12-12T07:01:20Z",
+      "annual_salary_mid": 180544.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4005611267",
+      "title": "Software Developer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005611267",
+      "created_at": "2026-12-12T06:30:06Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4006336938",
+      "title": "Software Developer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006336938",
+      "created_at": "2026-12-12T05:09:23Z",
+      "annual_salary_mid": 160000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4001158232",
+      "title": "Software Developer",
+      "company": "Prairie Logistics",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001158232",
+      "created_at": "2026-12-12T04:34:17Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002108979",
+      "title": "Senior Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002108979",
+      "created_at": "2026-12-12T01:52:53Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001050472",
+      "title": "Senior Software Engineer",
+      "company": "Hill Country Retail",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001050472",
+      "created_at": "2026-12-12T00:57:28Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4004217742",
+      "title": "Junior Software Engineer",
+      "company": "Gulf Coast Infra",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004217742",
+      "created_at": "2026-12-12T00:02:18Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4004298759",
+      "title": "Software Engineer",
+      "company": "Alamo Software",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004298759",
+      "created_at": "2026-12-11T23:53:03Z",
+      "annual_salary_mid": 187000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4001945803",
+      "title": "Software Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001945803",
+      "created_at": "2026-12-11T22:28:40Z",
+      "annual_salary_mid": 147000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4005772678",
+      "title": "Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005772678",
+      "created_at": "2026-12-11T21:26:44Z",
+      "annual_salary_mid": 185000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4006094822",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006094822",
+      "created_at": "2026-12-11T20:56:21Z",
+      "annual_salary_mid": 107000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4003004680",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003004680",
+      "created_at": "2026-12-11T19:22:55Z",
+      "annual_salary_mid": 159952.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4006228158",
+      "title": "Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006228158",
+      "created_at": "2026-12-11T18:58:45Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4005939860",
+      "title": "Software Developer",
+      "company": "Brazos Robotics",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005939860",
+      "created_at": "2026-12-11T18:15:02Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002762016",
+      "title": "Junior Software Engineer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002762016",
+      "created_at": "2026-12-11T16:45:39Z",
+      "annual_salary_mid": 100000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4005764733",
+      "title": "Senior Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005764733",
+      "created_at": "2026-12-11T14:55:42Z",
+      "annual_salary_mid": 205800.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4004089062",
+      "title": "Software Developer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004089062",
+      "created_at": "2026-12-11T14:45:48Z",
+      "annual_salary_mid": 100568.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4000619107",
+      "title": "Staff Software Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000619107",
+      "created_at": "2026-12-11T11:56:35Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000940845",
+      "title": "Backend Engineer",
+      "company": "Red River Health",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000940845",
+      "created_at": "2026-12-11T11:44:17Z",
+      "annual_salary_mid": 154500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4004382875",
+      "title": "Senior Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004382875",
+      "created_at": "2026-12-11T11:40:34Z",
+      "annual_salary_mid": 178500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4002384636",
+      "title": "Software Engineer",
+      "company": "Big Bend Analytics",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002384636",
+      "created_at": "2026-12-11T10:50:44Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4004000701",
+      "title": "Software Engineer",
+      "company": "Big Bend Analytics",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004000701",
+      "created_at": "2026-12-11T10:01:46Z",
+      "annual_salary_mid": 174000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4001685236",
+      "title": "Software Developer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001685236",
+      "created_at": "2026-12-11T09:03:08Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4003221928",
+      "title": "Senior Software Engineer",
+      "company": "Gulf Coast Infra",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003221928",
+      "created_at": "2026-12-11T08:50:47Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4005586969",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005586969",
+      "created_at": "2026-12-11T08:48:46Z",
+      "annual_salary_mid": 156000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4001344385",
+      "title": "Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001344385",
+      "created_at": "2026-12-11T08:48:10Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4004974578",
+      "title": "Senior Software Engineer",
+      "company": "Guadalupe Media",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004974578",
+      "created_at": "2026-12-11T08:35:53Z",
+      "annual_salary_mid": 222500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4004321687",
+      "title": "Senior Software Engineer",
+      "company": "Llano Aerospace",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004321687",
+      "created_at": "2026-12-11T08:14:07Z",
+      "annual_salary_mid": 155500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4005869002",
+      "title": "Senior Software Engineer",
+      "company": "Prairie Logistics",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005869002",
+      "created_at": "2026-12-11T07:26:53Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4502754362",
+      "title": "Senior Software Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4502754362",
+      "created_at": "2026-12-11T07:25:26Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4006557347",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006557347",
+      "created_at": "2026-12-11T06:27:14Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002901894",
+      "title": "Senior Software Engineer",
+      "company": "Pioneer Grid",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002901894",
+      "created_at": "2026-12-11T06:15:51Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001571868",
+      "title": "Software Engineer",
+      "company": "Pioneer Grid",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001571868",
+      "created_at": "2026-12-11T06:04:10Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4003252927",
+      "title": "Senior Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003252927",
+      "created_at": "2026-12-11T05:46:30Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001419710",
+      "title": "Staff Software Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001419710",
+      "created_at": "2026-12-11T05:09:30Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002832483",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002832483",
+      "created_at": "2026-12-11T05:03:56Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002929504",
+      "title": "Software Engineer",
+      "company": "Prairie Logistics",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002929504",
+      "created_at": "2026-12-11T03:56:02Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4006325221",
+      "title": "Junior Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006325221",
+      "created_at": "2026-12-11T01:52:51Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001012190",
+      "title": "Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001012190",
+      "created_at": "2026-12-11T01:51:44Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001309646",
+      "title": "Software Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001309646",
+      "created_at": "2026-12-11T00:29:15Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4003167010",
+      "title": "Backend Engineer",
+      "company": "Pioneer Grid",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003167010",
+      "created_at": "2026-12-11T00:11:10Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001110090",
+      "title": "Junior Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001110090",
+      "created_at": "2026-12-10T22:40:48Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4003808179",
+      "title": "Software Developer",
+      "company": "Red River Health",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003808179",
+      "created_at": "2026-12-10T22:19:41Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4003584206",
+      "title": "Software Developer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003584206",
+      "created_at": "2026-12-10T21:51:29Z",
+      "annual_salary_mid": 182500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4000695132",
+      "title": "Senior Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000695132",
+      "created_at": "2026-12-10T20:33:12Z",
+      "annual_salary_mid": 264000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4000716269",
+      "title": "Backend Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000716269",
+      "created_at": "2026-12-10T18:41:30Z",
+      "annual_salary_mid": 131500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4004898164",
+      "title": "Software Engineer",
+      "company": "Gulf Coast Infra",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004898164",
+      "created_at": "2026-12-10T18:20:21Z",
+      "annual_salary_mid": 116000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4002871021",
+      "title": "Senior Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002871021",
+      "created_at": "2026-12-10T18:14:33Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001904306",
+      "title": "Software Engineer",
+      "company": "Guadalupe Media",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001904306",
+      "created_at": "2026-12-10T15:32:50Z",
+      "annual_salary_mid": 195208.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4000904949",
+      "title": "Junior Software Engineer",
+      "company": "Red River Health",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000904949",
+      "created_at": "2026-12-10T15:30:42Z",
+      "annual_salary_mid": 114000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4000544208",
+      "title": "Backend Engineer",
+      "company": "Alamo Software",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000544208",
+      "created_at": "2026-12-10T15:30:14Z",
+      "annual_salary_mid": 131248.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4001451624",
+      "title": "Software Engineer",
+      "company": "Guadalupe Media",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001451624",
+      "created_at": "2026-12-10T15:20:53Z",
+      "annual_salary_mid": 117000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4004950802",
+      "title": "Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004950802",
+      "created_at": "2026-12-10T14:32:21Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4004815597",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004815597",
+      "created_at": "2026-12-10T14:14:05Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4003623737",
+      "title": "Junior Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003623737",
+      "created_at": "2026-12-10T13:08:50Z",
+      "annual_salary_mid": 112800.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4002355218",
+      "title": "Senior Software Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002355218",
+      "created_at": "2026-12-10T12:21:19Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001515344",
+      "title": "Software Engineer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001515344",
+      "created_at": "2026-12-10T11:56:33Z",
+      "annual_salary_mid": 169000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4006412257",
+      "title": "Software Engineer",
+      "company": "Pioneer Grid",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006412257",
+      "created_at": "2026-12-10T10:55:37Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4004850773",
+      "title": "Backend Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004850773",
+      "created_at": "2026-12-10T10:41:48Z",
+      "annual_salary_mid": 195000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4000053324",
+      "title": "Software Developer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000053324",
+      "created_at": "2026-12-10T10:27:18Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002848379",
+      "title": "Senior Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002848379",
+      "created_at": "2026-12-10T09:56:42Z",
+      "annual_salary_mid": 252000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4005251702",
+      "title": "Staff Software Engineer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005251702",
+      "created_at": "2026-12-10T09:12:19Z",
+      "annual_salary_mid": 244000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4006364657",
+      "title": "Software Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006364657",
+      "created_at": "2026-12-10T08:34:55Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4005791462",
+      "title": "Junior Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005791462",
+      "created_at": "2026-12-10T07:16:20Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001494708",
+      "title": "Software Developer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001494708",
+      "created_at": "2026-12-10T03:59:05Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001750203",
+      "title": "Senior Software Engineer",
+      "company": "Guadalupe Media",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001750203",
+      "created_at": "2026-12-10T03:24:17Z",
+      "annual_salary_mid": 241500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4003135136",
+      "title": "Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003135136",
+      "created_at": "2026-12-10T03:17:52Z",
+      "annual_salary_mid": 195500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4001001486",
+      "title": "Software Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001001486",
+      "created_at": "2026-12-10T02:20:25Z",
+      "annual_salary_mid": 182832.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4005039749",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005039749",
+      "created_at": "2026-12-10T01:02:10Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4006517224",
+      "title": "Software Engineer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006517224",
+      "created_at": "2026-12-10T01:00:04Z",
+      "annual_salary_mid": 103896.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4004259528",
+      "title": "Senior Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004259528",
+      "created_at": "2026-12-10T00:28:55Z",
+      "annual_salary_mid": 254500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4006459517",
+      "title": "Software Engineer",
+      "company": "Big Bend Analytics",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006459517",
+      "created_at": "2026-12-09T21:13:47Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000331829",
+      "title": "Software Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000331829",
+      "created_at": "2026-12-09T20:59:23Z",
+      "annual_salary_mid": 184500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4006508897",
+      "title": "Junior Software Engineer",
+      "company": "Red River Health",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006508897",
+      "created_at": "2026-12-09T19:35:52Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4004176304",
+      "title": "Software Engineer",
+      "company": "Llano Aerospace",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004176304",
+      "created_at": "2026-12-09T19:31:54Z",
+      "annual_salary_mid": 171600.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4005143931",
+      "title": "Staff Software Engineer",
+      "company": "Trinity Fintech",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005143931",
+      "created_at": "2026-12-09T16:53:29Z",
+      "annual_salary_mid": 286500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4005012255",
+      "title": "Backend Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005012255",
+      "created_at": "2026-12-09T11:24:00Z",
+      "annual_salary_mid": 101000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4001394976",
+      "title": "Software Developer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001394976",
+      "created_at": "2026-12-09T10:45:02Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4003925172",
+      "title": "Software Engineer",
+      "company": "Hill Country Retail",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003925172",
+      "created_at": "2026-12-09T09:51:03Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002507173",
+      "title": "Software Engineer",
+      "company": "Brazos Robotics",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002507173",
+      "created_at": "2026-12-09T08:20:39Z",
+      "annual_salary_mid": 132000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4000589420",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000589420",
+      "created_at": "2026-12-09T07:56:12Z",
+      "annual_salary_mid": 200096.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4002298376",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002298376",
+      "created_at": "2026-12-09T07:25:17Z",
+      "annual_salary_mid": 182500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4004148930",
+      "title": "Software Engineer",
+      "company": "Alamo Software",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004148930",
+      "created_at": "2026-12-09T04:53:27Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4005014037",
+      "title": "Software Developer",
+      "company": "Red River Health",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005014037",
+      "created_at": "2026-12-09T04:41:52Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001688790",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001688790",
+      "created_at": "2026-12-09T01:50:11Z",
+      "annual_salary_mid": 178500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4000473738",
+      "title": "Senior Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000473738",
+      "created_at": "2026-12-09T01:49:15Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4004995146",
+      "title": "Software Engineer",
+      "company": "Pioneer Grid",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004995146",
+      "created_at": "2026-12-08T22:04:29Z",
+      "annual_salary_mid": 182000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4002375919",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002375919",
+      "created_at": "2026-12-08T21:58:01Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000739318",
+      "title": "Software Engineer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000739318",
+      "created_at": "2026-12-08T21:05:49Z",
+      "annual_salary_mid": 110760.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4003392148",
+      "title": "Senior Software Engineer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003392148",
+      "created_at": "2026-12-08T19:07:55Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002642802",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002642802",
+      "created_at": "2026-12-08T18:36:13Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002997220",
+      "title": "Senior Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002997220",
+      "created_at": "2026-12-08T16:29:21Z",
+      "annual_salary_mid": 229000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4002419180",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002419180",
+      "created_at": "2026-12-08T16:04:05Z",
+      "annual_salary_mid": 175000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4002061929",
+      "title": "Software Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002061929",
+      "created_at": "2026-12-08T15:53:57Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001653971",
+      "title": "Software Developer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001653971",
+      "created_at": "2026-12-08T14:24:02Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002137142",
+      "title": "Software Developer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002137142",
+      "created_at": "2026-12-08T09:57:22Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4003074602",
+      "title": "Junior Software Engineer",
+      "company": "Alamo Software",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003074602",
+      "created_at": "2026-12-08T08:47:19Z",
+      "annual_salary_mid": 94500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4500242394",
+      "title": "Junior Software Engineer",
+      "company": "Prairie Logistics",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4500242394",
+      "created_at": "2026-12-08T06:49:52Z",
+      "annual_salary_mid": 126360.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4001167127",
+      "title": "Staff Software Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001167127",
+      "created_at": "2026-12-08T03:51:35Z",
+      "annual_salary_mid": 203320.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4005130544",
+      "title": "Staff Software Engineer",
+      "company": "Gulf Coast Infra",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005130544",
+      "created_at": "2026-12-08T02:42:56Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002956621",
+      "title": "Backend Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002956621",
+      "created_at": "2026-12-08T02:27:01Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4004039343",
+      "title": "Software Engineer",
+      "company": "Gulf Coast Infra",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004039343",
+      "created_at": "2026-12-08T02:01:03Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000130610",
+      "title": "Senior Software Engineer",
+      "company": "Guadalupe Media",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000130610",
+      "created_at": "2026-12-08T00:55:28Z",
+      "annual_salary_mid": 250500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4003835566",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003835566",
+      "created_at": "2026-12-08T00:48:08Z",
+      "annual_salary_mid": 143000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4003504316",
+      "title": "Staff Software Engineer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003504316",
+      "created_at": "2026-12-07T21:17:39Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001202030",
+      "title": "Backend Engineer",
+      "company": "Llano Aerospace",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001202030",
+      "created_at": "2026-12-07T21:11:15Z",
+      "annual_salary_mid": 191000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4004882670",
+      "title": "Software Developer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004882670",
+      "created_at": "2026-12-07T20:43:18Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4003519020",
+      "title": "Software Engineer",
+      "company": "Big Bend Analytics",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003519020",
+      "created_at": "2026-12-07T20:14:02Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002394482",
+      "title": "Software Engineer",
+      "company": "Alamo Software",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002394482",
+      "created_at": "2026-12-07T18:51:38Z",
+      "annual_salary_mid": 108000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4006381630",
+      "title": "Senior Software Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006381630",
+      "created_at": "2026-12-07T17:50:31Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000421449",
+      "title": "Software Engineer",
+      "company": "Big Bend Analytics",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000421449",
+      "created_at": "2026-12-07T16:27:58Z",
+      "annual_salary_mid": 175500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4004430226",
+      "title": "Software Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004430226",
+      "created_at": "2026-12-07T16:27:05Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4004339818",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004339818",
+      "created_at": "2026-12-07T15:40:30Z",
+      "annual_salary_mid": 107500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4003831005",
+      "title": "Software Engineer",
+      "company": "Guadalupe Media",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003831005",
+      "created_at": "2026-12-07T13:56:02Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4005660633",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005660633",
+      "created_at": "2026-12-07T13:52:14Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000921914",
+      "title": "Senior Software Engineer",
+      "company": "Hill Country Retail",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000921914",
+      "created_at": "2026-12-07T13:37:55Z",
+      "annual_salary_mid": 290472.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4005153061",
+      "title": "Software Engineer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005153061",
+      "created_at": "2026-12-07T13:33:55Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002582588",
+      "title": "Software Developer",
+      "company": "Llano Aerospace",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002582588",
+      "created_at": "2026-12-07T10:46:13Z",
+      "annual_salary_mid": 196000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4000380017",
+      "title": "Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000380017",
+      "created_at": "2026-12-07T09:45:13Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4004805133",
+      "title": "Senior Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004805133",
+      "created_at": "2026-12-07T08:31:55Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000871203",
+      "title": "Junior Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000871203",
+      "created_at": "2026-12-07T06:39:03Z",
+      "annual_salary_mid": 67500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4004812519",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004812519",
+      "created_at": "2026-12-07T05:40:53Z",
+      "annual_salary_mid": 100200.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4005064601",
+      "title": "Backend Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005064601",
+      "created_at": "2026-12-07T05:22:41Z",
+      "annual_salary_mid": 152500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4506260727",
+      "title": "Senior Software Engineer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4506260727",
+      "created_at": "2026-12-07T04:33:04Z",
+      "annual_salary_mid": 216424.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4005199603",
+      "title": "Software Developer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005199603",
+      "created_at": "2026-12-07T03:29:16Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4506520499",
+      "title": "Software Engineer",
+      "company": "Big Bend Analytics",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4506520499",
+      "created_at": "2026-12-07T02:54:12Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001155605",
+      "title": "Junior Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001155605",
+      "created_at": "2026-12-07T01:56:38Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4004584639",
+      "title": "Staff Software Engineer",
+      "company": "Pioneer Grid",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004584639",
+      "created_at": "2026-12-06T22:39:01Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001744146",
+      "title": "Backend Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001744146",
+      "created_at": "2026-12-06T21:30:42Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4006119039",
+      "title": "Software Developer",
+      "company": "Brazos Robotics",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006119039",
+      "created_at": "2026-12-06T19:04:33Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4005606023",
+      "title": "Backend Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005606023",
+      "created_at": "2026-12-06T17:55:32Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001830610",
+      "title": "Software Engineer",
+      "company": "Gulf Coast Infra",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001830610",
+      "created_at": "2026-12-06T16:40:49Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002201506",
+      "title": "Software Developer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002201506",
+      "created_at": "2026-12-06T16:11:36Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4003125779",
+      "title": "Senior Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003125779",
+      "created_at": "2026-12-06T15:43:05Z",
+      "annual_salary_mid": 253000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4002440119",
+      "title": "Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002440119",
+      "created_at": "2026-12-06T14:05:17Z",
+      "annual_salary_mid": 180000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4004008200",
+      "title": "Junior Software Engineer",
+      "company": "Pioneer Grid",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004008200",
+      "created_at": "2026-12-06T13:57:25Z",
+      "annual_salary_mid": 73800.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4002864620",
+      "title": "Staff Software Engineer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002864620",
+      "created_at": "2026-12-06T13:10:41Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000118827",
+      "title": "Staff Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000118827",
+      "created_at": "2026-12-06T12:12:50Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4005733980",
+      "title": "Staff Software Engineer",
+      "company": "Pioneer Grid",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005733980",
+      "created_at": "2026-12-06T11:46:55Z",
+      "annual_salary_mid": 197000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4000171146",
+      "title": "Software Developer",
+      "company": "Gulf Coast Infra",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000171146",
+      "created_at": "2026-12-06T08:48:39Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4500455159",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4500455159",
+      "created_at": "2026-12-06T08:33:12Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001772800",
+      "title": "Staff Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001772800",
+      "created_at": "2026-12-06T08:28:19Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000772908",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000772908",
+      "created_at": "2026-12-06T07:29:39Z",
+      "annual_salary_mid": 112000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4002945927",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002945927",
+      "created_at": "2026-12-06T07:21:45Z",
+      "annual_salary_mid": 141000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4000685180",
+      "title": "Senior Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000685180",
+      "created_at": "2026-12-06T06:49:05Z",
+      "annual_salary_mid": 235500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4005270334",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005270334",
+      "created_at": "2026-12-06T05:43:39Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002093272",
+      "title": "Software Developer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002093272",
+      "created_at": "2026-12-06T03:05:41Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002240841",
+      "title": "Software Developer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002240841",
+      "created_at": "2026-12-06T01:11:23Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4005929985",
+      "title": "Software Engineer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005929985",
+      "created_at": "2026-12-06T00:51:45Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4004275698",
+      "title": "Software Developer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004275698",
+      "created_at": "2026-12-06T00:11:30Z",
+      "annual_salary_mid": 97552.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4003600716",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003600716",
+      "created_at": "2026-12-05T22:58:43Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4005955680",
+      "title": "Senior Software Engineer",
+      "company": "Gulf Coast Infra",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005955680",
+      "created_at": "2026-12-05T22:24:30Z",
+      "annual_salary_mid": 217500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4003317188",
+      "title": "Software Engineer",
+      "company": "Alamo Software",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003317188",
+      "created_at": "2026-12-05T21:52:39Z",
+      "annual_salary_mid": 110500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4005538672",
+      "title": "Senior Software Engineer",
+      "company": "Guadalupe Media",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005538672",
+      "created_at": "2026-12-05T19:23:41Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4003481048",
+      "title": "Software Engineer",
+      "company": "Hill Country Retail",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003481048",
+      "created_at": "2026-12-05T19:02:06Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002013012",
+      "title": "Software Developer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002013012",
+      "created_at": "2026-12-05T18:21:49Z",
+      "annual_salary_mid": 121200.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4006155608",
+      "title": "Software Developer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006155608",
+      "created_at": "2026-12-05T13:24:11Z",
+      "annual_salary_mid": 106200.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4001250013",
+      "title": "Software Developer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001250013",
+      "created_at": "2026-12-05T13:03:05Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4004309244",
+      "title": "Staff Software Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004309244",
+      "created_at": "2026-12-05T12:55:32Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002248439",
+      "title": "Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002248439",
+      "created_at": "2026-12-05T12:05:33Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4004152429",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004152429",
+      "created_at": "2026-12-05T11:03:14Z",
+      "annual_salary_mid": 111280.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4000932557",
+      "title": "Software Developer",
+      "company": "Trinity Fintech",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000932557",
+      "created_at": "2026-12-05T10:38:29Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000699638",
+      "title": "Software Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000699638",
+      "created_at": "2026-12-05T10:28:35Z",
+      "annual_salary_mid": 134500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4000955354",
+      "title": "Senior Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000955354",
+      "created_at": "2026-12-05T08:50:23Z",
+      "annual_salary_mid": 248400.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4503300144",
+      "title": "Senior Software Engineer",
+      "company": "Red River Health",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4503300144",
+      "created_at": "2026-12-05T08:47:07Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001255808",
+      "title": "Staff Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001255808",
+      "created_at": "2026-12-05T08:20:21Z",
+      "annual_salary_mid": 216424.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4006319160",
+      "title": "Staff Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006319160",
+      "created_at": "2026-12-05T06:03:35Z",
+      "annual_salary_mid": 296000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4005807343",
+      "title": "Software Developer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005807343",
+      "created_at": "2026-12-05T05:05:55Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4500165110",
+      "title": "Software Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4500165110",
+      "created_at": "2026-12-05T04:09:11Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000143873",
+      "title": "Senior Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000143873",
+      "created_at": "2026-12-05T04:00:03Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000665175",
+      "title": "Software Engineer",
+      "company": "Alamo Software",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000665175",
+      "created_at": "2026-12-05T03:24:50Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002486758",
+      "title": "Senior Software Engineer",
+      "company": "Caprock Energy",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002486758",
+      "created_at": "2026-12-04T22:25:17Z",
+      "annual_salary_mid": 175800.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4002513744",
+      "title": "Senior Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002513744",
+      "created_at": "2026-12-04T22:24:39Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4005237500",
+      "title": "Software Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005237500",
+      "created_at": "2026-12-04T21:24:23Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4502604016",
+      "title": "Software Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4502604016",
+      "created_at": "2026-12-04T19:23:11Z",
+      "annual_salary_mid": 112500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4006112272",
+      "title": "Senior Software Engineer",
+      "company": "Gulf Coast Infra",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006112272",
+      "created_at": "2026-12-04T17:58:48Z",
+      "annual_salary_mid": 248144.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4001503450",
+      "title": "Senior Software Engineer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001503450",
+      "created_at": "2026-12-04T17:19:55Z",
+      "annual_salary_mid": 190800.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4000382934",
+      "title": "Software Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000382934",
+      "created_at": "2026-12-04T17:09:18Z",
+      "annual_salary_mid": 124500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4002076324",
+      "title": "Backend Engineer",
+      "company": "Gulf Coast Infra",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002076324",
+      "created_at": "2026-12-04T15:54:02Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000410092",
+      "title": "Software Engineer",
+      "company": "Caprock Energy",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000410092",
+      "created_at": "2026-12-04T15:11:35Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001963611",
+      "title": "Software Developer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001963611",
+      "created_at": "2026-12-04T14:43:06Z",
+      "annual_salary_mid": 178500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4505974863",
+      "title": "Backend Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4505974863",
+      "created_at": "2026-12-04T11:07:57Z",
+      "annual_salary_mid": 159500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4505337403",
+      "title": "Backend Engineer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4505337403",
+      "created_at": "2026-12-04T05:04:58Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001367715",
+      "title": "Software Developer",
+      "company": "Big Bend Analytics",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001367715",
+      "created_at": "2026-12-03T23:01:21Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4004676023",
+      "title": "Backend Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004676023",
+      "created_at": "2026-12-03T20:21:50Z",
+      "annual_salary_mid": 99000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4503356431",
+      "title": "Software Developer",
+      "company": "Llano Aerospace",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4503356431",
+      "created_at": "2026-12-03T18:06:16Z",
+      "annual_salary_mid": 123500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4004359485",
+      "title": "Backend Engineer",
+      "company": "Gulf Coast Infra",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004359485",
+      "created_at": "2026-12-03T11:54:51Z",
+      "annual_salary_mid": 178360.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4501730023",
+      "title": "Backend Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4501730023",
+      "created_at": "2026-12-03T02:26:47Z",
+      "annual_salary_mid": 164000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4001950661",
+      "title": "Backend Engineer",
+      "company": "Gulf Coast Infra",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001950661",
+      "created_at": "2026-12-02T06:35:13Z",
+      "annual_salary_mid": 96500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4000233133",
+      "title": "Software Developer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000233133",
+      "created_at": "2026-12-02T03:28:47Z",
+      "annual_salary_mid": 170500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4004409648",
+      "title": "Backend Engineer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004409648",
+      "created_at": "2026-12-02T02:44:39Z",
+      "annual_salary_mid": 139500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4003527493",
+      "title": "Backend Engineer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003527493",
+      "created_at": "2026-12-01T22:22:01Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4005526238",
+      "title": "Software Developer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005526238",
+      "created_at": "2026-12-01T22:09:16Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4003270953",
+      "title": "Backend Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003270953",
+      "created_at": "2026-12-01T20:54:56Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4005848491",
+      "title": "Software Developer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005848491",
+      "created_at": "2026-12-01T19:14:07Z",
+      "annual_salary_mid": 167000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4001058413",
+      "title": "Software Developer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001058413",
+      "created_at": "2026-12-01T18:26:56Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4005507162",
+      "title": "Software Developer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005507162",
+      "created_at": "2026-12-01T14:01:35Z",
+      "annual_salary_mid": 186500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4506530842",
+      "title": "Backend Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4506530842",
+      "created_at": "2026-12-01T09:24:03Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4003149207",
+      "title": "Software Developer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003149207",
+      "created_at": "2026-12-01T03:00:48Z",
+      "annual_salary_mid": 172000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4004228500",
+      "title": "Backend Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004228500",
+      "created_at": "2026-12-01T01:52:49Z",
+      "annual_salary_mid": 98500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4003887238",
+      "title": "Backend Engineer",
+      "company": "Pioneer Grid",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003887238",
+      "created_at": "2026-11-30T22:04:56Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000281906",
+      "title": "Backend Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000281906",
+      "created_at": "2026-11-30T18:54:23Z",
+      "annual_salary_mid": 13150.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4001286165",
+      "title": "Backend Engineer",
+      "company": "Brazos Robotics",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001286165",
+      "created_at": "2026-11-30T15:37:20Z",
+      "annual_salary_mid": 152000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4004736784",
+      "title": "Software Developer",
+      "company": "Prairie Logistics",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004736784",
+      "created_at": "2026-11-30T08:37:17Z",
+      "annual_salary_mid": 129000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4004905933",
+      "title": "Backend Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004905933",
+      "created_at": "2026-11-29T17:28:20Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000059488",
+      "title": "Backend Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000059488",
+      "created_at": "2026-11-29T17:24:04Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4004703656",
+      "title": "Backend Engineer",
+      "company": "Llano Aerospace",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004703656",
+      "created_at": "2026-11-29T04:38:21Z",
+      "annual_salary_mid": 169000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4000706811",
+      "title": "Software Developer",
+      "company": "Brazos Robotics",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000706811",
+      "created_at": "2026-11-28T10:34:31Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4006575252",
+      "title": "Backend Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006575252",
+      "created_at": "2026-11-27T23:00:00Z",
+      "annual_salary_mid": 131500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4006044352",
+      "title": "Software Developer",
+      "company": "Gulf Coast Infra",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006044352",
+      "created_at": "2026-11-27T13:08:43Z",
+      "annual_salary_mid": 139000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4003607774",
+      "title": "Software Developer",
+      "company": "Big Bend Analytics",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003607774",
+      "created_at": "2026-11-27T11:49:29Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000090030",
+      "title": "Backend Engineer",
+      "company": "Llano Aerospace",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000090030",
+      "created_at": "2026-11-27T02:19:40Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4003387339",
+      "title": "Backend Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003387339",
+      "created_at": "2026-11-27T00:28:17Z",
+      "annual_salary_mid": 169416.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4000269967",
+      "title": "Backend Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000269967",
+      "created_at": "2026-11-25T15:09:51Z",
+      "annual_salary_mid": 88000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4005343974",
+      "title": "Software Developer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005343974",
+      "created_at": "2026-11-25T06:19:17Z",
+      "annual_salary_mid": 102500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4003857100",
+      "title": "Software Developer",
+      "company": "Hill Country Retail",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4003857100",
+      "created_at": "2026-11-25T01:23:56Z",
+      "annual_salary_mid": 165000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4000654033",
+      "title": "Backend Engineer",
+      "company": "Pecan Street Labs",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000654033",
+      "created_at": "2026-11-24T22:26:42Z",
+      "annual_salary_mid": 198500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4000527678",
+      "title": "Backend Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000527678",
+      "created_at": "2026-11-24T13:38:01Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4006223199",
+      "title": "Backend Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006223199",
+      "created_at": "2026-11-24T01:59:51Z",
+      "annual_salary_mid": 16400.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4002936817",
+      "title": "Software Developer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002936817",
+      "created_at": "2026-11-23T22:03:41Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4005474457",
+      "title": "Backend Engineer",
+      "company": "Alamo Software",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005474457",
+      "created_at": "2026-11-23T11:23:02Z",
+      "annual_salary_mid": 157500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4006281838",
+      "title": "Backend Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006281838",
+      "created_at": "2026-11-23T10:46:39Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4004692257",
+      "title": "Backend Engineer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004692257",
+      "created_at": "2026-11-22T17:52:40Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4006499152",
+      "title": "Backend Engineer",
+      "company": "Lone Star Data Co",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006499152",
+      "created_at": "2026-11-22T15:27:38Z",
+      "annual_salary_mid": 194500.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4005292839",
+      "title": "Software Developer",
+      "company": "Big Bend Analytics",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005292839",
+      "created_at": "2026-11-22T13:18:21Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4505688611",
+      "title": "Backend Engineer",
+      "company": "Mesa Ridge Works",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4505688611",
+      "created_at": "2026-11-22T04:26:35Z",
+      "annual_salary_mid": 188000.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4005426255",
+      "title": "Backend Engineer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4005426255",
+      "created_at": "2026-11-22T01:28:47Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4001275059",
+      "title": "Software Developer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4001275059",
+      "created_at": "2026-11-21T23:48:13Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4006065788",
+      "title": "Software Developer",
+      "company": "Bluebonnet Systems",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4006065788",
+      "created_at": "2026-11-21T21:25:22Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4000550631",
+      "title": "Backend Engineer",
+      "company": "Gulf Coast Infra",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4000550631",
+      "created_at": "2026-11-21T16:37:58Z",
+      "annual_salary_mid": null,
+      "salary_currency": null
+    },
+    {
+      "posting_id": "mock:4002784872",
+      "title": "Software Developer",
+      "company": "Red River Health",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4002784872",
+      "created_at": "2026-11-21T15:01:44Z",
+      "annual_salary_mid": 136800.0,
+      "salary_currency": "USD"
+    },
+    {
+      "posting_id": "mock:4004649686",
+      "title": "Software Developer",
+      "company": "Llano Aerospace",
+      "location": "Texas, United States",
+      "url": "https://example.invalid/mock-job/4004649686",
+      "created_at": "2026-11-20T06:54:03Z",
+      "annual_salary_mid": 107744.0,
+      "salary_currency": "USD"
+    }
+  ]
+}
