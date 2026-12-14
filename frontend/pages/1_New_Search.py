@@ -6,9 +6,11 @@ import time
 
 import streamlit as st
 from components.api_client import ApiError, get_client
+from components.auth import require_authenticated_user
 from components.views import render_clarification, render_plan_review, render_progress
 
 st.set_page_config(page_title="New search - Talent Market Scout", layout="wide")
+require_authenticated_user()
 st.title("New market search")
 client = get_client()
 

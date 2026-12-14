@@ -17,8 +17,14 @@ class ApiError(Exception):
 
 class ApiClient:
     def __init__(self, base_url: str) -> None:
+        if "://" not in base_url:
+            base_url = f"http://{base_url}"
         self.base_url = base_url.rstrip("/")
-        self._client = httpx.Client(base_url=self.base_url, timeout=20)
+        token = os.getenv("SCOUT_API_TOKEN")
+        if os.getenv("REQUIRE_API_AUTH", "").strip().lower() in {"1", "true", "yes"} and not token:
+            raise ApiError("API authentication is enabled but SCOUT_API_TOKEN is not configured.")
+        headers = {"Authorization": f"Bearer {token}"} if token else {}
+        self._client = httpx.Client(base_url=self.base_url, timeout=20, headers=headers)
 
     def _request(self, method: str, path: str, **kwargs: Any) -> httpx.Response:
         try:

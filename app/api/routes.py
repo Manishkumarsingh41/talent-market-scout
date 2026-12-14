@@ -39,6 +39,13 @@ def graph_structure(request: Request) -> dict:
 
 @router.post("/runs", status_code=202, response_model=RunView)
 def create_run(body: CreateRunRequest, request: Request) -> RunView:
+    retry_after = request.app.state.run_rate_limiter.acquire()
+    if retry_after is not None:
+        raise HTTPException(
+            status_code=429,
+            detail="The run limit has been reached. Try again later.",
+            headers={"Retry-After": str(retry_after)},
+        )
     record = _manager(request).start(
         request_text=body.request_text,
         request_fields=body.fields(),

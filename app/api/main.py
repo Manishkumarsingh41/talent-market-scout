@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hmac
 import logging
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
@@ -9,6 +10,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 
+from app.api.rate_limit import RunRateLimiter
 from app.api.routes import router
 from app.core.config import Settings, get_settings
 from app.core.errors import ConfigurationError, RunNotFoundError, RunStateError, ScoutError
@@ -54,7 +56,28 @@ def create_app(settings: Settings | None = None, deps: ScoutDependencies | None 
     app.state.settings = settings
     app.state.graph = graph
     app.state.manager = manager
+    app.state.run_rate_limiter = RunRateLimiter(settings.max_runs_per_hour)
     app.include_router(router)
+
+    @app.middleware("http")
+    async def require_api_token(request: Request, call_next):
+        if not settings.require_api_auth or request.url.path == "/health":
+            return await call_next(request)
+        expected = settings.api_access_token.get_secret_value()
+        authorization = request.headers.get("authorization", "")
+        scheme, separator, supplied = authorization.partition(" ")
+        valid = (
+            separator
+            and scheme.casefold() == "bearer"
+            and hmac.compare_digest(supplied.encode("utf-8"), expected.encode("utf-8"))
+        )
+        if not valid:
+            return JSONResponse(
+                {"detail": "Authentication required."},
+                status_code=401,
+                headers={"WWW-Authenticate": "Bearer"},
+            )
+        return await call_next(request)
 
     @app.exception_handler(RunNotFoundError)
     async def _not_found(_: Request, exc: RunNotFoundError) -> JSONResponse:

@@ -5,13 +5,10 @@ job listings and produces a brief covering demand, advertised pay, commonly requ
 and hiring outlook. Figures are calculated from the postings included in the report, and each
 insight shows its evidence count and confidence level.
 
-> **Status of verification.** All components run and are covered by 154 automated tests
-> (passing on Python 3.11, 3.12 and 3.13). The build environment had no network access to
-> Adzuna or Gemini, so **live API calls are NOT VERIFIED**: they were tested against mocked
-> HTTP and a scripted tool-calling chat model, and the two sample runs in `samples/` are
-> **MOCK DEMONSTRATION DATA** produced with the built-in mock job source and the offline
-> reasoner. Run `python main.py check` with your keys to verify the live services
-> ([section 14](#14-api-configuration-and-live-verification)).
+> **Verification status.** The sample runs in `samples/` are **MOCK DEMONSTRATION DATA**,
+> not live market results. Live Adzuna and Gemini verification is pending; run
+> `python main.py check` in an environment configured with your credentials. Run the
+> automated tests with `python -m pytest` after installing `requirements-dev.txt`.
 
 ---
 
@@ -333,7 +330,7 @@ talent-market-scout/
 ├── tests/           # unit/, integration/, fixtures/
 ├── samples/         # two sample runs (see samples/README.md)
 ├── docs/            # architecture.md, technical_writeup.md, demo_walkthrough.md, graph.mmd
-├── scripts/         # run_samples.py
+├── scripts/         # run_samples.py and container startup helpers
 ├── .streamlit/config.toml   # no usage telemetry; binds to localhost
 ├── .env.example  .gitignore  .dockerignore  Dockerfile  docker-compose.yml
 ├── requirements.txt  requirements-dev.txt  pyproject.toml
@@ -351,7 +348,8 @@ cp .env.example .env                                    # then add keys (optiona
 
 ## 13. Environment configuration
 
-All settings are environment variables (or `.env`); see `.env.example` for the full list.
+Application settings can be supplied as environment variables or in `.env`; see
+`.env.example` for local settings. Render-only sign-in variables are listed below.
 
 | Variable | Default | Meaning |
 |---|---|---|
@@ -363,6 +361,8 @@ All settings are environment variables (or `.env`); see `.env.example` for the f
 | `MIN_RELEVANT_POSTINGS` | 30 | Below this, the search is broadened |
 | `TARGET_POSTINGS` | 250 | How many postings retrieval aims for |
 | `MAX_API_CALLS_PER_RUN` | 30 | Hard cap on Adzuna calls per run |
+| `REQUIRE_API_AUTH` / `API_ACCESS_TOKEN` | `false` / - | Protect API routes with a bearer token when enabled |
+| `MAX_RUNS_PER_HOUR` | 12 | Maximum number of new runs per API process in one hour |
 | `BATCH_SIZE` | 50 | Postings per analysis batch |
 | `FX_RATES` | - | e.g. `{"INR_USD": 0.012}` for requested-currency conversion |
 | `CHECKPOINT_BACKEND` | `sqlite` | `memory` for MemorySaver |
@@ -418,6 +418,39 @@ python main.py run "Engineer, Texas" --answers '{"answers": {"role": "Civil Engi
 # Docker (API + UI)
 docker compose up --build
 ```
+
+## Render deployment
+
+The repository includes a Render Blueprint in `render.yaml`. It creates a private API
+service with a persistent SQLite disk and a public Streamlit service. The UI requires Google
+sign-in, the API accepts requests only from the UI's bearer token, and the API limits new runs
+to six per hour with at most eight Adzuna calls per run. These are shared limits for the
+single API instance, not per-user quotas. Approved users share run history.
+
+1. In Render, create a Blueprint from this GitHub repository and deploy the `main` branch.
+   The API service uses a paid plan so its disk and private-network endpoint persist; the UI
+   uses the free web-service plan, which may sleep when idle. The startup scripts prepare
+   runtime files and drop to the unprivileged `scout` user before serving.
+2. Before signing in, configure Google's OAuth consent screen and create a web client. In
+   testing mode, add each approved account as a Google test user. Add the UI's Render URL plus
+   `/oauth2callback` as an authorized redirect URI. The client ID and secret are separate
+   from `GOOGLE_API_KEY`.
+3. Enter the prompted values in Render's Environment settings: Adzuna application ID/key,
+   Gemini API key, Google OAuth client ID/secret, and the comma-separated
+   `UI_ALLOWED_EMAILS` allowlist. Add only the email addresses you want to grant access.
+   Render generates the API token and Streamlit cookie secret. Never put these values in
+   GitHub or this chat.
+4. If Render assigns a different URL than the one registered with Google, update the OAuth
+   redirect URI to `https://<ui-service>.onrender.com/oauth2callback`. The app uses
+   `RENDER_EXTERNAL_URL` by default; for a custom domain, set `STREAMLIT_REDIRECT_URI` to
+   that domain's HTTPS callback URL in the UI service settings.
+5. Test the UI sign-in, a mock-free live search, clarification/resume, plan approval, and
+   report downloads. Confirm the brief says `live_postings`; a successful deployment alone
+   does not verify Adzuna or Gemini.
+
+Share only the Streamlit UI URL. The API runs as a private service. Every approved account can
+see the shared run history, so use this setup for a controlled assessment demo, not sensitive
+client data.
 
 API walkthrough:
 

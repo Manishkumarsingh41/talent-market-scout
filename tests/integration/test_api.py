@@ -4,6 +4,7 @@ import time
 
 import pytest
 from fastapi.testclient import TestClient
+from pydantic import SecretStr
 
 from app.api.main import create_app
 
@@ -29,6 +30,30 @@ def test_health_reports_modes_without_secrets(api):
     body = api.get("/health").json()
     assert body["status"] == "ok"
     assert body["config"]["jobs_mode"] == "mock" and body["config"]["llm_provider"] == "offline"
+
+
+def test_api_auth_protects_routes_and_allows_health(settings):
+    protected = settings.model_copy(
+        update={
+            "require_api_auth": True,
+            "api_access_token": SecretStr("test-token"),
+        }
+    )
+    with TestClient(create_app(protected)) as client:
+        assert client.get("/health").status_code == 200
+        assert client.get("/graph").status_code == 401
+        response = client.get("/graph", headers={"Authorization": "Bearer test-token"})
+        assert response.status_code == 200
+
+
+def test_api_limits_new_runs(settings):
+    limited = settings.model_copy(update={"max_runs_per_hour": 1})
+    with TestClient(create_app(limited)) as client:
+        first = client.post("/runs", json={"request_text": "Data Analyst, Bangalore"})
+        second = client.post("/runs", json={"request_text": "Data Analyst, Bangalore"})
+        assert first.status_code == 202
+        assert second.status_code == 429
+        assert second.headers["Retry-After"]
 
 
 def test_clear_request_runs_to_completion_with_reports(api):

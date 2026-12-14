@@ -49,6 +49,9 @@ class Settings(BaseSettings):
     adzuna_results_per_page: int = Field(50, ge=1, le=50)
     max_pages_per_query: int = Field(5, ge=1, le=10)
     max_api_calls_per_run: int = Field(30, ge=1, le=100)
+    api_access_token: SecretStr | None = None
+    require_api_auth: bool = False
+    max_runs_per_hour: int = Field(12, ge=1, le=1000)
 
     min_relevant_postings: int = Field(30, ge=1)
     target_postings: int = Field(250, ge=10, le=1000)
@@ -112,6 +115,10 @@ class Settings(BaseSettings):
 
     def validate_runtime(self) -> None:
         """Fail fast with a readable message when an explicit mode lacks credentials."""
+        if self.require_api_auth and self.api_access_token is None:
+            raise ConfigurationError(
+                "REQUIRE_API_AUTH=true requires API_ACCESS_TOKEN. Set it in the service environment."
+            )
         if self.jobs_mode == "live" and not self.adzuna_credentials_present:
             raise ConfigurationError(
                 "JOBS_MODE=live requires ADZUNA_APP_ID and ADZUNA_APP_KEY. "

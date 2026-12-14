@@ -42,6 +42,11 @@ def test_explicit_modes_without_credentials_fail_with_a_clear_message(kwargs, mi
         _settings(**kwargs).validate_runtime()
 
 
+def test_api_auth_requires_a_token_when_enabled():
+    with pytest.raises(ConfigurationError, match="API_ACCESS_TOKEN"):
+        _settings(require_api_auth=True).validate_runtime()
+
+
 def test_public_summary_never_contains_secrets():
     settings = _settings(
         adzuna_app_id="my-id", adzuna_app_key="super-secret-key", google_api_key="google-secret"

@@ -18,7 +18,7 @@ services:
 
   ui:
     build: .
-    command: ["python", "-m", "streamlit", "run", "frontend/Home.py", "--server.port", "8501", "--server.address", "0.0.0.0"]
+    command: ["python", "scripts/start_ui.py"]
     environment:
       BACKEND_URL: http://api:8000
     ports:

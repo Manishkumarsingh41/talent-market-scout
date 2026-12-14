@@ -5,9 +5,11 @@ from __future__ import annotations
 import pandas as pd
 import streamlit as st
 from components.api_client import ApiError, get_client
+from components.auth import require_authenticated_user
 from components.views import STATUS_LABELS
 
 st.set_page_config(page_title="History - Talent Market Scout", layout="wide")
+require_authenticated_user()
 st.title("Search history")
 client = get_client()
 

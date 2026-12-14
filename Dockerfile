@@ -13,10 +13,10 @@ RUN pip install -r requirements.txt
 COPY app ./app
 COPY frontend ./frontend
 COPY .streamlit ./.streamlit
+COPY scripts ./scripts
 COPY main.py .
 
-RUN useradd --create-home --uid 10001 scout && mkdir -p /app/data && chown -R scout /app
-USER scout
+RUN useradd --create-home --uid 10001 --user-group scout && mkdir -p /app/data && chown -R scout /app
 
 EXPOSE 8000 8501
-CMD ["python", "main.py", "api", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["python", "scripts/start_api.py"]

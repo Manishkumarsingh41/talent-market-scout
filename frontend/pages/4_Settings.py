@@ -4,8 +4,10 @@ from __future__ import annotations
 
 import streamlit as st
 from components.api_client import DEFAULT_BACKEND, ApiError, get_client
+from components.auth import require_authenticated_user
 
 st.set_page_config(page_title="Settings - Talent Market Scout", layout="wide")
+require_authenticated_user()
 st.title("Settings")
 
 url = st.text_input("Backend URL", st.session_state.get("backend_url", DEFAULT_BACKEND))

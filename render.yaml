@@ -1,0 +1,73 @@
+services:
+  - type: pserv
+    name: talent-market-scout-api
+    runtime: docker
+    region: ohio
+    plan: 0.5c-512mb
+    dockerCommand: python scripts/start_api.py
+    disk:
+      name: scout-data
+      mountPath: /app/data
+      sizeGB: 1
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: DATA_DIR
+        value: /app/data
+      - key: CHECKPOINT_BACKEND
+        value: sqlite
+      - key: JOBS_MODE
+        value: live
+      - key: LLM_PROVIDER
+        value: google_genai
+      - key: LLM_MODEL
+        value: gemini-3.6-flash
+      - key: REQUIRE_API_AUTH
+        value: "true"
+      - key: API_ACCESS_TOKEN
+        generateValue: true
+      - key: MAX_RUNS_PER_HOUR
+        value: "6"
+      - key: MAX_API_CALLS_PER_RUN
+        value: "8"
+      - key: ADZUNA_APP_ID
+        sync: false
+      - key: ADZUNA_APP_KEY
+        sync: false
+      - key: GOOGLE_API_KEY
+        sync: false
+
+  - type: web
+    name: talent-market-scout-ui
+    runtime: docker
+    region: ohio
+    plan: free
+    dockerCommand: python scripts/start_ui.py
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: BACKEND_URL
+        fromService:
+          type: pserv
+          name: talent-market-scout-api
+          property: hostport
+      - key: SCOUT_API_TOKEN
+        fromService:
+          type: pserv
+          name: talent-market-scout-api
+          envVarKey: API_ACCESS_TOKEN
+      - key: REQUIRE_API_AUTH
+        value: "true"
+      - key: REQUIRE_UI_AUTH
+        value: "true"
+      - key: MAX_RUNS_PER_HOUR
+        value: "6"
+      - key: UI_ALLOWED_EMAILS
+        sync: false
+      - key: GOOGLE_OAUTH_CLIENT_ID
+        sync: false
+      - key: GOOGLE_OAUTH_CLIENT_SECRET
+        sync: false
+      - key: STREAMLIT_COOKIE_SECRET
+        generateValue: true

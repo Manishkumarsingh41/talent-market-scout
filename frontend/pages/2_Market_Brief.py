@@ -4,9 +4,11 @@ from __future__ import annotations
 
 import streamlit as st
 from components.api_client import ApiError, get_client
+from components.auth import require_authenticated_user
 from components.views import render_brief
 
 st.set_page_config(page_title="Market brief - Talent Market Scout", layout="wide")
+require_authenticated_user()
 st.title("Market brief")
 client = get_client()
 

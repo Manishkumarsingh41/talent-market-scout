@@ -4,10 +4,12 @@ from __future__ import annotations
 
 import streamlit as st
 from components.api_client import ApiError, get_client
+from components.auth import require_authenticated_user
 
 st.set_page_config(
     page_title="Talent Market Scout", page_icon=":material/travel_explore:", layout="wide"
 )
+require_authenticated_user()
 
 st.title("Talent Market Scout")
 st.markdown(
