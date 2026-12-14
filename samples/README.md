@@ -1,20 +1,24 @@
 # Sample runs
 
-Both samples were produced by executing the real application end to end with
-`python scripts/run_samples.py`: the same compiled LangGraph graph, interrupt/resume,
+The checked-in folders `sample_a_data_analyst_bangalore/` and `sample_b_engineer_texas/`
+are preserved mock demonstrations. New runs from `python scripts/run_samples.py` go to
+`samples/live/` by default, so generating live examples never overwrites the mock examples.
+Both use the real application end to end: the same compiled LangGraph graph, interrupt/resume,
 retrieval loop, batch analysis and brief validation used by the API.
 
-**Data provenance: MOCK DEMONSTRATION DATA (mock job source + offline reasoner).** The environment where these were generated had no
-network access to Adzuna or Gemini. The runs therefore used the built-in mock job source
-(synthetic, Adzuna-shaped postings with fictional employers and `example.invalid` URLs) and
-the offline rule-based reasoner. Counts, employers and salaries are **not market evidence**.
-Each brief says this in its banner, in `run_notes.is_demo_data` and in
-`run_notes.evidence_status = "mock_demonstration_data"`, and `request.json` has a
-`data_mode` field saying the same.
+**Data provenance of checked-in folders: MOCK DEMONSTRATION DATA (mock job source + offline
+reasoner).** The environment where those examples were generated had no network access to
+Adzuna or Gemini. They use the built-in mock job source (synthetic, Adzuna-shaped postings
+with fictional employers and `example.invalid` URLs) and the offline reasoner. Counts,
+employers and salaries are **not market evidence**. Each brief says this in its banner,
+`run_notes.is_demo_data`, `run_notes.evidence_status = "mock_demonstration_data"`, and
+`request.json`'s `data_mode`.
 
-To regenerate them from live data, put `ADZUNA_APP_ID`, `ADZUNA_APP_KEY` and
-`GOOGLE_API_KEY` in `.env`, confirm access with `python main.py check`, and run
-`python scripts/run_samples.py` again. Live files will say `LIVE Adzuna postings`.
+To create separate examples from live data, set `ADZUNA_APP_ID`, `ADZUNA_APP_KEY` and
+`GOOGLE_API_KEY` in `.env`, confirm access with `python main.py check`, then run
+`python scripts/run_samples.py`. Live output is written to `samples/live/` and each result
+records its own data source and evidence status. If the run falls back or the API returns no
+results, the output records that status instead of claiming live postings.
 
 | Folder | Request | Clarifying pause | Scripted answers |
 |---|---|---|---|

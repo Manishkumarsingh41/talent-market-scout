@@ -1,0 +1,185 @@
+{
+  "plan": {
+    "country_code": "in",
+    "location": "Bangalore",
+    "location_label": "Bangalore, India",
+    "title_variants": [
+      "Data Analyst",
+      "Business Intelligence Analyst",
+      "Reporting Analyst",
+      "Business Analyst"
+    ],
+    "fallback_titles": [
+      "Analytics Analyst",
+      "MIS Analyst",
+      "Insights Analyst",
+      "Data Scientist"
+    ],
+    "title_only": true,
+    "max_days_old": 30,
+    "target_postings": 250,
+    "distance_km": null,
+    "currency": "INR",
+    "rationale": "Search 4 common title variants in Bangalore, India for postings from the last 30 days, matching keywords in the job title.",
+    "broadening_steps": []
+  },
+  "query_log": [
+    {
+      "attempt": 0,
+      "title": "Data Analyst",
+      "location": "Bangalore",
+      "country_code": "in",
+      "page": 1,
+      "title_only": true,
+      "max_days_old": 30,
+      "status": "ok",
+      "results": 50,
+      "total_available": 61,
+      "source": "adzuna",
+      "error": null,
+      "at": "2026-12-14T06:53:54.097168Z"
+    },
+    {
+      "attempt": 0,
+      "title": "Business Intelligence Analyst",
+      "location": "Bangalore",
+      "country_code": "in",
+      "page": 1,
+      "title_only": true,
+      "max_days_old": 30,
+      "status": "ok",
+      "results": 3,
+      "total_available": 3,
+      "source": "adzuna",
+      "error": null,
+      "at": "2026-12-14T06:53:55.936175Z"
+    },
+    {
+      "attempt": 0,
+      "title": "Reporting Analyst",
+      "location": "Bangalore",
+      "country_code": "in",
+      "page": 1,
+      "title_only": true,
+      "max_days_old": 30,
+      "status": "ok",
+      "results": 33,
+      "total_available": 33,
+      "source": "adzuna",
+      "error": null,
+      "at": "2026-12-14T06:53:56.255854Z"
+    },
+    {
+      "attempt": 0,
+      "title": "Business Analyst",
+      "location": "Bangalore",
+      "country_code": "in",
+      "page": 1,
+      "title_only": true,
+      "max_days_old": 30,
+      "status": "ok",
+      "results": 50,
+      "total_available": 141,
+      "source": "adzuna",
+      "error": null,
+      "at": "2026-12-14T06:53:56.841056Z"
+    },
+    {
+      "attempt": 0,
+      "title": "Data Analyst",
+      "location": "Bangalore",
+      "country_code": "in",
+      "page": 2,
+      "title_only": true,
+      "max_days_old": 30,
+      "status": "ok",
+      "results": 11,
+      "total_available": 61,
+      "source": "adzuna",
+      "error": null,
+      "at": "2026-12-14T06:54:00.213145Z"
+    },
+    {
+      "attempt": 0,
+      "title": "Business Analyst",
+      "location": "Bangalore",
+      "country_code": "in",
+      "page": 2,
+      "title_only": true,
+      "max_days_old": 30,
+      "status": "ok",
+      "results": 50,
+      "total_available": 141,
+      "source": "adzuna",
+      "error": null,
+      "at": "2026-12-14T06:54:00.567794Z"
+    },
+    {
+      "attempt": 0,
+      "title": "Business Analyst",
+      "location": "Bangalore",
+      "country_code": "in",
+      "page": 3,
+      "title_only": true,
+      "max_days_old": 30,
+      "status": "ok",
+      "results": 41,
+      "total_available": 141,
+      "source": "adzuna",
+      "error": null,
+      "at": "2026-12-14T06:54:02.803401Z"
+    }
+  ],
+  "dedupe_summary": {
+    "fetched": 238,
+    "duplicates_removed": 16,
+    "irrelevant": 5,
+    "relevant": 217,
+    "analysed": 217,
+    "enough": true
+  },
+  "batch_reports": [
+    {
+      "batch_id": 0,
+      "postings": 50,
+      "method": "llm",
+      "dropped_unsupported_skills": 32,
+      "note": null
+    },
+    {
+      "batch_id": 1,
+      "postings": 50,
+      "method": "llm",
+      "dropped_unsupported_skills": 10,
+      "note": null
+    },
+    {
+      "batch_id": 2,
+      "postings": 50,
+      "method": "llm",
+      "dropped_unsupported_skills": 50,
+      "note": null
+    },
+    {
+      "batch_id": 3,
+      "postings": 50,
+      "method": "llm",
+      "dropped_unsupported_skills": 0,
+      "note": null
+    },
+    {
+      "batch_id": 4,
+      "postings": 17,
+      "method": "lexicon",
+      "dropped_unsupported_skills": 0,
+      "note": "Skill extraction used the lexicon for 17 postings: the API quota is exhausted [GoogleRateLimitError]"
+    }
+  ],
+  "assumptions": [
+    "No seniority was given, so postings at all levels are included."
+  ],
+  "warnings": [
+    "Skill extraction used the lexicon for 17 postings: the API quota is exhausted [GoogleRateLimitError]",
+    "Brief writing fell back to the template: LLM unavailable: the API quota is exhausted [GoogleRateLimitError]"
+  ]
+}

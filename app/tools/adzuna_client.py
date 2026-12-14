@@ -13,9 +13,10 @@ import logging
 import random
 import re
 import time
-from collections.abc import Callable
+from collections.abc import Callable, Collection
 from datetime import UTC, datetime
 from typing import Any, Literal, Protocol
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 import httpx
 from pydantic import BaseModel, Field, ValidationError, field_validator
@@ -92,8 +93,24 @@ def _positive_float(value: Any) -> float | None:
     return number if number > 0 else None
 
 
+def _sanitize_redirect_url(url: str, sensitive_values: Collection[str]) -> str:
+    parts = urlsplit(url)
+    safe_query = [
+        (key, value)
+        for key, value in parse_qsl(parts.query, keep_blank_values=True)
+        if not any(secret and secret in key + value for secret in sensitive_values)
+    ]
+    return urlunsplit(
+        (parts.scheme, parts.netloc, parts.path, urlencode(safe_query), parts.fragment)
+    )
+
+
 def normalize_adzuna_job(
-    raw: dict[str, Any], query_title: str, currency: str, source: Literal["adzuna", "mock"]
+    raw: dict[str, Any],
+    query_title: str,
+    currency: str,
+    source: Literal["adzuna", "mock"],
+    sensitive_values: Collection[str] = (),
 ) -> JobPosting:
     """Map one Adzuna result to a JobPosting. Raises ValueError if required fields are missing."""
     if not isinstance(raw, dict):
@@ -127,7 +144,7 @@ def normalize_adzuna_job(
         location=strip_html(location.get("display_name")) or None,
         location_area=[str(a) for a in area],
         description=strip_html(raw.get("description"))[:2000],
-        url=url,
+        url=_sanitize_redirect_url(url, sensitive_values),
         created_at=_parse_datetime(raw.get("created")),
         contract_type=raw.get("contract_type") or None,
         contract_time=raw.get("contract_time") or None,
@@ -146,7 +163,10 @@ def _api_error_text(payload: Any) -> str:
 
 
 def normalize_search_payload(
-    payload: Any, query: JobQuery, source: Literal["adzuna", "mock"]
+    payload: Any,
+    query: JobQuery,
+    source: Literal["adzuna", "mock"],
+    sensitive_values: Collection[str] = (),
 ) -> SearchResult:
     """Validate the payload shape and normalise every usable result."""
     if not isinstance(payload, dict):
@@ -161,7 +181,9 @@ def normalize_search_payload(
     skipped = 0
     for raw in results:
         try:
-            postings.append(normalize_adzuna_job(raw, query.title, currency, source))
+            postings.append(
+                normalize_adzuna_job(raw, query.title, currency, source, sensitive_values)
+            )
         except (ValueError, TypeError, ValidationError):
             skipped += 1
     count = payload.get("count")
@@ -219,7 +241,9 @@ class AdzunaClient:
             params["where"] = query.location
         started = time.perf_counter()
         payload = self._get_json(f"/{query.country_code}/search/{query.page}", params)
-        result = normalize_search_payload(payload, query, source="adzuna")
+        result = normalize_search_payload(
+            payload, query, source="adzuna", sensitive_values=self._credentials.values()
+        )
         logger.info(
             "Adzuna %s '%s' in %s page %d: %d results, %s total, %d malformed (%.0f ms)",
             query.country_code,

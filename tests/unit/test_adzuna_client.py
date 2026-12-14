@@ -44,6 +44,24 @@ def test_normalisation_of_fixture_payload():
     assert third.salary is None and third.created_at is None
 
 
+def test_normalized_posting_urls_do_not_retain_adzuna_credentials():
+    payload = json.loads(json.dumps(FIXTURE))
+    payload["results"][0]["redirect_url"] = (
+        "https://www.adzuna.in/details/4401?utm_source=my-app-id&app_key=my-secret-key&ref=job"
+    )
+
+    result = normalize_search_payload(
+        payload,
+        QUERY,
+        source="adzuna",
+        sensitive_values=("my-app-id", "my-secret-key"),
+    )
+
+    assert result.postings[0].url == "https://www.adzuna.in/details/4401?ref=job"
+    assert "my-app-id" not in result.postings[0].url
+    assert "my-secret-key" not in result.postings[0].url
+
+
 def test_query_parameters_and_pagination():
     seen = {}
 

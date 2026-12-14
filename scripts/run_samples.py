@@ -1,14 +1,17 @@
-"""Regenerate the two sample runs in samples/ by executing the real graph.
+"""Run the two real graph scenarios, preserving the checked-in mock examples.
 
     python scripts/run_samples.py
+    python scripts/run_samples.py --output-dir samples/live
 
 It uses whatever .env configures. With ADZUNA_* and GOOGLE_API_KEY set, the samples
 come from live postings and Gemini; without them, the run uses the labelled mock job
 source and the offline reasoner, and every output file says MOCK DEMONSTRATION DATA.
+Outputs default to samples/live so existing mock examples are not overwritten.
 """
 
 from __future__ import annotations
 
+import argparse
 import csv
 import json
 import sys
@@ -126,7 +129,7 @@ def write_evidence(path: Path, result: RunResult) -> None:
     annotations = values.get("posting_annotations", {})
     compensation = values["stats"].compensation
     pay = {p.posting_id: p for p in compensation.points}
-    with path.open("w", newline="") as handle:
+    with path.open("w", newline="", encoding="utf-8") as handle:
         writer = csv.writer(handle)
         writer.writerow(
             [
@@ -184,8 +187,17 @@ def run_log(result: RunResult) -> dict[str, Any]:
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--output-dir",
+        type=Path,
+        default=Path("samples/live"),
+        help="Output folder (default: samples/live; existing mock samples are preserved)",
+    )
+    args = parser.parse_args()
+    out_root = args.output_dir if args.output_dir.is_absolute() else ROOT / args.output_dir
+
     settings = get_settings().model_copy(update={"checkpoint_backend": "memory"})
-    out_root = ROOT / "samples"
     for sample in SAMPLES:
         deps = build_dependencies(settings)
         graph = build_graph(deps, create_checkpointer(settings), create_store(settings))
@@ -213,12 +225,17 @@ def main() -> int:
                 },
                 indent=2,
             )
-            + "\n"
+            + "\n",
+            encoding="utf-8",
         )
-        (folder / "brief.json").write_text(values["brief"].model_dump_json(indent=2) + "\n")
-        (folder / "brief.md").write_text(values["markdown"])
-        (folder / "transcript.md").write_text(transcript(sample, result))
-        (folder / "run_log.json").write_text(json.dumps(run_log(result), indent=2) + "\n")
+        (folder / "brief.json").write_text(
+            values["brief"].model_dump_json(indent=2) + "\n", encoding="utf-8"
+        )
+        (folder / "brief.md").write_text(values["markdown"], encoding="utf-8")
+        (folder / "transcript.md").write_text(transcript(sample, result), encoding="utf-8")
+        (folder / "run_log.json").write_text(
+            json.dumps(run_log(result), indent=2) + "\n", encoding="utf-8"
+        )
         write_evidence(folder / "postings_evidence.csv", result)
         print(
             f"wrote {folder.relative_to(ROOT)} [{MODE_LABELS[notes.evidence_status]}] "

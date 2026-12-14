@@ -1,0 +1,16 @@
+{
+  "request_text": "Engineer, Texas",
+  "scripted_answers": [
+    {
+      "answers": {
+        "role": "Software Engineer",
+        "location": "All of Texas"
+      }
+    }
+  ],
+  "data_source": "adzuna",
+  "data_mode": "LIVE Adzuna postings",
+  "llm_mode": "google_genai:gemini-3.6-flash",
+  "thread_id": "8d96f41630c64d3ebe8bb7ed7b26846d",
+  "generated_at": "2026-12-14T06:54:29+00:00"
+}

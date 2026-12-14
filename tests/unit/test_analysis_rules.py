@@ -78,6 +78,15 @@ def test_outlook_rules(kwargs, label, rule):
     assert "\n" not in decision.reason
 
 
+def test_high_demand_reason_does_not_claim_candidate_supply():
+    decision = classify_outlook(
+        signals(total_available=1500, distinct_employers=80, fresh_share_7d=0.5),
+        min_relevant=30,
+    )
+    assert "strong recent employer demand" in decision.reason
+    assert "do not measure candidate supply" in decision.reason
+
+
 def test_batches_cover_every_posting_exactly_once():
     items = list(range(230))
     batches = make_batches(items, 50)

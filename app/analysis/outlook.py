@@ -69,7 +69,8 @@ def classify_outlook(signals: OutlookSignals, min_relevant: int) -> OutlookDecis
         return OutlookDecision(
             "Hard to fill",
             f"{volume} matching ads from {employers} employers, with {fresh_pct}% posted in the "
-            "last 7 days, signal demand running ahead of supply.",
+            "last 7 days, indicate strong recent employer demand; job ads do not measure "
+            "candidate supply.",
             volume_confidence,
             "high_demand",
         )
